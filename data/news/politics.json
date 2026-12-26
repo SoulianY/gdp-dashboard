@@ -1,429 +1,386 @@
 {
- "generated_at": "2026-12-26T07:18:11.498526+09:00",
- "overview": "조희대 대법원장 탄핵소추를 둘러싼 대학가 반발과 여야 공방이 성탄 연휴에도 이어졌다. 민주당에서는 탄핵 철회론이 나와 내홍이 계속됐고, 국민의힘 장동혁 대표는 이틀째 도보 투쟁에 나섰다.",
+ "generated_at": "2026-12-27T07:17:59.516290+09:00",
+ "overview": "조희대 대법원장 탄핵소추를 둘러싼 여야 대치가 이어지는 가운데 이재명 대통령이 일몰법 필리버스터 철회와 한은 이전 입장을 국민의힘에 공개 요구했다. 여야는 29일 필리버스터 대치를 예고했다.",
  "stories": [
   {
    "category": "정치",
-   "headline": "민주당 내 탄핵 철회론 확산, 당론 결정 과정 비판까지",
-   "body": "조희대 대법원장 탄핵소추를 규탄하는 움직임이 거세지면서 민주당 일각에서 탄핵을 철회해야 한다는 주장과 졸속 추진 지적이 나오고 있다. 조국 혁신정책연구원장은 이언주 의원 등 철회론을 꺼낸 의원들을 겨냥해 '비겁 그 자체'라고 비판했다. 이건태 의원은 철회 주장을 정치공세라고 반박하며 대학생들을 적극적으로 만나려 한다고 말했다. 전남대가 탄핵소추 반대를 공식 입장으로 정하자 여당 내에서는 충격적이라는 분위기가 감지됐고, 일각에서는 대학가가 조 대법원장 비판은 하지 않는다는 불편한 시선도 나온다. 민주당이 대학생들과의 대화 성사에 기대를 거는 상황이다.",
-   "image": "https://flexible.img.hani.co.kr/flexible/normal/300/180/imgdb/child/2026/1225/53_17981925752163_20261225501355.webp",
-   "outlets": 4,
-   "sources": [
-    {
-     "source": "경향신문",
-     "title": "조국 “조희대 탄핵 철회하자는 의원들 비겁 그자체…낮은 자세로 탄핵 정당성 알려야”",
-     "link": "https://www.khan.co.kr/article/202612251405001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news"
-    },
-    {
-     "source": "한겨레",
-     "title": "조국 “‘조희대 탄핵 철회’ 주장하는 민주 의원들, 비겁 그 자체”",
-     "link": "https://www.hani.co.kr/arti/politics/politics_general/1293711.html"
-    },
-    {
-     "source": "SBS",
-     "title": "'탄핵 철회론'에 흔들리는 민주당…내홍 계속",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909931&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "source": "SBS",
-     "title": "'탄핵 철회론'에 흔들리는 민주당",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910087&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "source": "한겨레",
-     "title": "민주 이건태 “대학생들 적극적으로 만나려 해…탄핵 철회 주장은 정치공세”",
-     "link": "https://www.hani.co.kr/arti/politics/politics_general/1293661.html"
-    },
-    {
-     "source": "경향신문",
-     "title": "“조희대 비판은 왜 안하나” 대학가에 슬슬 ‘불편한 심기’ 드러내는 민주당",
-     "link": "https://www.khan.co.kr/article/202612251459001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "\"우리 뜻과 같다\"…'사면초가' 與, 대학생과 대화 성사에 기대감",
-     "link": "https://www.yna.co.kr/view/AKR20261225033700001"
-    }
-   ]
-  },
-  {
-   "category": "정치",
-   "headline": "장동혁 '탄핵 기각' 도보 투쟁 이틀째, 당내 시선은 한동훈 가처분",
-   "body": "국민의힘 장동혁 대표는 성탄절인 25일에도 '헌법 103조' 조끼를 입고 도보 행진을 이어가며 이재명 재판 재개와 탄핵 기각을 위해 싸워야 한다고 말했다. 국민의힘은 26일에도 도보 행진과 시민문화제로 장외 여론전을 이어간다. 다만 경향신문은 당내 시선이 다음달 나올 것으로 보이는 한동훈 의원의 제명 효력정지 가처분 결과에 쏠려 있다고 전했다. 한 의원이 당원 신분을 회복하면 비당권파의 장 대표 퇴진 요구가 커질 것이라는 전망이다.",
-   "image": "https://img.sbs.co.kr/newimg/news/20261225/202253455.jpg",
+   "headline": "한은 세종 이전 놓고 대통령·국민의힘 공방",
+   "body": "이재명 대통령은 국민의힘이 과거 한국은행의 춘천 이전을 공약했다며, 세종 이전을 반대하는 이유를 제시해 달라고 공개 질의했다. 대통령은 비난과 반발이 있어도 국민에게 약속한 일은 해내야 하며 인기 관리보다 나라에 필요한 일에 힘쓰겠다고 밝혔다. 국민의힘 임이자 정책위의장은 도지사 유치 공약과 대통령의 결정이 같으냐고 반문했고, 장동혁 대표는 대통령이 책임을 국민의힘 탓으로 돌리고 있다고 비판했다. 공공기관 지방 이전을 둘러싼 반발에 맞서 국민연금공단 이사장도 세종·전주가 오지냐며 반박했다.",
+   "image": "https://img.sbs.co.kr/newimg/news/20261226/202253662.jpg",
    "outlets": 4,
    "sources": [
     {
      "source": "연합뉴스",
-     "title": "'도보 투쟁 2일차' 장동혁 \"반드시 탄핵 기각될 수 있게 싸워야\"",
-     "link": "https://www.yna.co.kr/view/AKR20261225040700001"
+     "title": "李대통령 \"'한은 춘천 이전 공약' 국힘, 세종은 반대…왜 안되나\"(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261226028451001"
     },
     {
      "source": "SBS",
-     "title": "'도보 투쟁 2일차' 장동혁 \"반드시 조희대 탄핵 기각될 수 있게 싸워야\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909818&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "張 도보투쟁·당은 시민문화제…국힘, '曺탄핵반대' 연휴 여론전",
-     "link": "https://www.yna.co.kr/view/AKR20261225042900001"
+     "title": "\"입장 밝혀라\"…\"세종은 왜?\" 이 대통령 '한은 이전' 반문",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910583&plink=RSSLINK&cooper=RSSREADER"
     },
     {
      "source": "한겨레",
-     "title": "장동혁, ‘헌법 103조’ 조끼 입고 이틀째 도보 행진 [포토]",
-     "link": "https://www.hani.co.kr/arti/politics/politics_general/1293704.html"
-    },
-    {
-     "source": "한겨레",
-     "title": "장동혁 “가장 우울한 크리스마스…이 대통령 더는 가망 없어”",
-     "link": "https://www.hani.co.kr/arti/politics/assembly/1293672.html"
+     "title": "이 대통령 “국힘, 한은 ‘춘천 이전’ 공약…세종은 왜 반대?” 공개질의",
+     "link": "https://www.hani.co.kr/arti/politics/bluehouse/1293759.html"
     },
     {
      "source": "경향신문",
-     "title": "장동혁, 성탄절에도 ‘조희대 탄핵 기각’ 도보 투쟁…당내 시선은 한동훈 가처분 결과에",
-     "link": "https://www.khan.co.kr/article/202612251709001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news"
+     "title": "이 대통령, 국민의힘에 “한은 춘천 이전은 되고 세종은 왜 안 되나…납득하면 재검토”",
+     "link": "https://www.khan.co.kr/article/202612261643001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news"
+    },
+    {
+     "source": "SBS",
+     "title": "이 대통령 \"한은, 춘천은 되고 세종은 안 되는 이유 궁금\"…국민의힘에 공개질의",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910499&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "source": "경향신문",
+     "title": "이 대통령, 공공기관 지방이전에 “반발 이겨내고 필요한 일 하라고 국민이 권한 주신 것”",
+     "link": "https://www.khan.co.kr/article/202612261445011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "李대통령 \"반대 무릅쓰고 필요한 일 하라고 국민이 권한 준 것\"",
+     "link": "https://www.yna.co.kr/view/AKR20261226035700001"
+    },
+    {
+     "source": "한겨레",
+     "title": "이 대통령, 한은 이전 반발 속 “비난하고 반발해도 해야 할 일 꼭 해내야”",
+     "link": "https://www.hani.co.kr/arti/politics/bluehouse/1293765.html"
+    },
+    {
+     "source": "한겨레",
+     "title": "이 대통령 “공공기관 이전, 인기 관리보다 나라에 필요한 일에 심혈”",
+     "link": "https://www.hani.co.kr/arti/politics/bluehouse/1293754.html"
+    },
+    {
+     "source": "SBS",
+     "title": "임이자 \"도지사 유치 공약과 대통령 결정이 똑같나?\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910620&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "source": "경향신문",
+     "title": "장동혁, 한은 이전 논란에 “국민의힘 탓으로 돌리고 있다”…이 대통령 맹비난",
+     "link": "https://www.khan.co.kr/article/202612261824001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news"
+    },
+    {
+     "source": "한겨레",
+     "title": "김성주 국민연금 이사장 “1~2시간 거리 세종·전주가 오지인가”",
+     "link": "https://www.hani.co.kr/arti/politics/administration/1293757.html"
     }
    ]
   },
   {
    "category": "정치",
-   "headline": "이 대통령 지지율 취임 후 최고점 대비 31%P 하락",
-   "body": "한국갤럽 자료에서 이재명 대통령의 12월 국정 긍정평가는 35%, 부정평가는 55%였다. 최고점이었던 4월보다 31%포인트 낮은 수치다. 핵심 지지층인 40·50대의 이탈이 가장 컸다고 경향신문은 전했다. 이 대통령은 성탄 메시지에서 매 순간 더 치열하게 국정에 임하고 성과로 보답하겠다고 밝혔다.",
-   "image": "https://img.khan.co.kr/news/2026/12/25/rcv.PHOTOPOOL.20261222.kpa17979037552262f102d5_P1.jpg",
-   "outlets": 4,
-   "sources": [
-    {
-     "source": "경향신문",
-     "title": "2년차 노무현·윤석열과 비슷하다···이 대통령 지지율, 고점 대비 31%P 하락",
-     "link": "https://www.khan.co.kr/article/202612251346001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news"
-    },
-    {
-     "source": "경향신문",
-     "title": "성탄 메시지 낸 이 대통령 “더 나은 내일 꿈꿀 수 있게···매 순간 더 치열하게 국정 임하겠다”",
-     "link": "https://www.khan.co.kr/article/202612251015001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news"
-    },
-    {
-     "source": "한겨레",
-     "title": "이 대통령, 성탄 메시지 “매 순간 더 치열하게 국정 임하겠다”",
-     "link": "https://www.hani.co.kr/arti/politics/bluehouse/1293654.html"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "李대통령 \"국정 나침반 되는 국민께 성과로 보답하도록 최선\"",
-     "link": "https://www.yna.co.kr/view/AKR20261225024000001"
-    },
-    {
-     "source": "SBS",
-     "title": "이 대통령, 성탄 메시지…\"국민께 성과로 보답하도록 최선\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909604&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "source": "경향신문",
-     "title": "이 대통령 부부, 성탄절 맞아 명동성당·새문안교회서 미사와 예배···“국민 평안·화합 기원”",
-     "link": "https://www.khan.co.kr/article/202612251822001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "李대통령, 성탄 미사·예배 참석…靑 \"국민 평안·화합 기원\"",
-     "link": "https://www.yna.co.kr/view/AKR20261225054300001"
-    },
-    {
-     "source": "한겨레",
-     "title": "이 대통령 부부, 성탄 미사·예배 참석…국민 평안과 화합 기원",
-     "link": "https://www.hani.co.kr/arti/politics/bluehouse/1293725.html"
-    }
-   ]
-  },
-  {
-   "category": "정치",
-   "headline": "새 외교장관, 미·일과 첫 통화…중국과는 1월 조율",
-   "body": "임웅순 외교부 장관은 24일 루비오 미 국무장관, 25일 모테기 일본 외무상과 취임 후 첫 통화를 했다. 일본과는 다음 달 셔틀외교의 성공적 개최를 위해 협력하기로 했다. 경향신문에 따르면 미국은 동맹 현대화를 앞세워 한반도 방위에서 한국의 역할·책임 확대를 시사했고, 한국은 대미 무역흑자가 불공정 무역 관행에서 비롯된 것이 아니라고 강조했다. 임 장관은 내년 1월 초 왕이 중국 외교부장과의 통화도 추진한다.",
-   "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/25/AKR20261225032100504_01_i_P2.jpg",
+   "headline": "조희대 탄핵 반대 대학생·보수 진영 장외 여론전 확산",
+   "body": "조희대 대법원장 탄핵소추에 반대하는 대학생들의 규탄 움직임이 이어지고 있다. DGIST 학생총회에서도 규탄 결의안이 가결됐다. 서울 도심에서는 영하 한파 속에 탄핵 반대와 촉구 집회가 맞섰고, 장동혁 대표는 도보 행진을, 한동훈 의원은 국회 앞 만민공동회를, 오세훈 서울시장은 1인 시위를 이어갔다. 한 의원은 대통령이 탄핵 취소를 말해야 한다고 요구했다. 탄핵소추단은 대법관 격려금과 업무추진비 집행의 위법성을 입증하기 위해 헌법재판소에 사실조회 등을 신청했다고 밝혔다. 야당 이종욱 의원은 윤석열 정부 때 민주당이 주도한 탄핵 14건 중 11건이 기각됐다고 주장했다.",
+   "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/27/AKR20261227002600053_01_i_P2.jpg",
    "outlets": 4,
    "sources": [
     {
      "source": "연합뉴스",
-     "title": "임웅순, 日모테기와 통화…\"내달 셔틀외교 성공개최 협력\"",
-     "link": "https://www.yna.co.kr/view/AKR20261225032100504"
+     "title": "동국대 학생총회, 한파속 '曺탄핵소추 규탄' 결의안 채택",
+     "link": "https://www.yna.co.kr/view/AKR20261226052300004"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "디지스트 학생총회서 대법원장 탄핵소추 규탄 결의안 가결",
+     "link": "https://www.yna.co.kr/view/AKR20261227002600053"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "\"불법탄핵\"vs\"탄핵촉구\"…주말 도심 영하 한파속 찬반집회 맞서",
+     "link": "https://www.yna.co.kr/view/AKR20261226043000004"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "張 도보투쟁·韓 만민공동회·吳는 1인시위…연휴 탄핵반대 여론전(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261226024351001"
     },
     {
      "source": "SBS",
-     "title": "임웅순, 일본 모테기와 통화…\"내달 셔틀외교 성공개최 협력\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909728&plink=RSSLINK&cooper=RSSREADER"
+     "title": "장동혁 도보투쟁·한동훈 만민공동회·오세훈 1인 시위…야권 '3인 3색' 여론전",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910608&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "韓 \"李대통령이 탄핵 취소 말해야…이리 가면 끌려내려 올 것\"",
+     "link": "https://www.yna.co.kr/view/AKR20261226041100001"
+    },
+    {
+     "source": "경향신문",
+     "title": "한동훈 “이 대통령이 탄핵 취소 말해야…이런 식으로 가다간 끌려내려올 것”",
+     "link": "https://www.khan.co.kr/article/202612261659001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news"
+    },
+    {
+     "source": "SBS",
+     "title": "한동훈 \"이 대통령이 탄핵 취소 말해야…민주공화정 지키자\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910534&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "張, 당내외 '탄핵반대 도보투쟁' 비판에 \"청년 열정 짓밟나…비겁\"",
+     "link": "https://www.yna.co.kr/view/AKR20261226024300001"
+    },
+    {
+     "source": "SBS",
+     "title": "장동혁, '탄핵 반대 도보투쟁' 비판에 \"청년 열정 짓밟나…비겁한 짓\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910366&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "source": "SBS",
+     "title": "'도보 투쟁' 장동혁 \"청년 열정과 애국심, 폄훼하지 말라\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910631&plink=RSSLINK&cooper=RSSREADER"
     },
     {
      "source": "한겨레",
-     "title": "임웅순 장관, 일본 외무상과 통화…“셔틀외교 성공적 개최 노력”",
-     "link": "https://www.hani.co.kr/arti/politics/politics_general/1293684.html"
+     "title": "조희대 탄핵 소추단 “비싼 음식값 감추려 참석자 부풀려…업추비 30배↑”",
+     "link": "https://www.hani.co.kr/arti/politics/assembly/1293760.html"
     },
     {
-     "source": "경향신문",
-     "title": "임웅순, 미국 이어 일본 외교수장과 첫 통화…중국 왕이와 내년 1월 통화 조율",
-     "link": "https://www.khan.co.kr/article/202612251641001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news"
-    },
-    {
-     "source": "경향신문",
-     "title": "미국 ‘동맹 현대화’·한국 ‘동맹 강화·무역적자’ 대응 방점…한·미 외교장관 첫 통화",
-     "link": "https://www.khan.co.kr/article/202612251434001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news"
-    },
-    {
-     "source": "경향신문",
-     "title": "“미국이 ‘무역적자’ 들이밀면, 한국은 ‘반도체·HBM’ 들이대자”[반도 앨리스]",
-     "link": "https://www.khan.co.kr/article/202612251624001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news"
+     "source": "연합뉴스",
+     "title": "野이종욱 \"尹때 與주도 탄핵 중 기각 11건…1인평균 직무정지 187일\"",
+     "link": "https://www.yna.co.kr/view/AKR20261224154500001"
     }
    ]
   },
   {
    "category": "정치",
-   "headline": "성탄 연휴에도 이어진 대법원장 탄핵 정국, 헌재 심리 속도전 요청",
-   "body": "국회 조희대 대법원장 탄핵소추위원단은 25일 헌법재판소에 주 2~3회 집중심리를 요청할 방침이라고 밝혔다. 더불어민주당 주도로 구성된 소추단이 심리 속도를 높이려는 것이다. 여야는 성탄절을 맞아 갈등과 대립의 해소를 촉구하면서도 탄핵 사태를 두고는 공방을 이어갔다. 국민의힘은 일부 여권 인사들이 대학생 시국선언을 '어린애 떼쓰기' 취급한다고 비판했다.",
-   "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122403100001300_P2.jpg",
-   "outlets": 3,
+   "headline": "핵잠 상세설계 착수 선언…핵연료 협상은 더뎌",
+   "body": "이재명 대통령은 핵추진잠수함을 독자기술로 건조할 수 있으며 건조 절차를 이미 시작했다고 밝혔다. 내년 상세설계 착수를 위한 예산을 확보했고, 미국과 핵연료 도입 절차를 협의 중이라고 했다. SBS는 핵연료 확보를 위한 한미 실무협상이 지지부진하다고 짚었다. 한미는 정상회담에서 안보협의 재개에 합의했지만, 미 측의 외교장관 통화 결과 발표를 두고 협의 향방이 주목된다. 한편 연간 200건 안팎이던 대대급 이상 한미연합훈련은 작년 130건, 올해 150여 건으로 줄었다.",
+   "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122410820001300_P2.jpg",
+   "outlets": 4,
    "sources": [
     {
      "source": "연합뉴스",
-     "title": "국회 조희대 탄핵소추단 \"헌재에 주 2∼3회 집중심리 요청 방침\"",
-     "link": "https://www.yna.co.kr/view/AKR20261225026000001"
+     "title": "李대통령 \"핵잠 건조절차 이미 시작…강력한 자력방위 시대열것\"",
+     "link": "https://www.yna.co.kr/view/AKR20261226031200001"
     },
     {
-     "source": "연합뉴스",
-     "title": "'범여' 曺탄핵소추단, 헌재에 '주 2~3회 집중심리' 요청키로(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261225026051001"
+     "source": "경향신문",
+     "title": "이 대통령 “핵잠 이미 건조 절차 시작…강력한 자력방위 시대 열겠다”",
+     "link": "https://www.khan.co.kr/article/202612261339001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news"
+    },
+    {
+     "source": "SBS",
+     "title": "이 대통령 \"핵잠 상세설계 착수\"…핵연료 협상 지지부진",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910585&plink=RSSLINK&cooper=RSSREADER"
     },
     {
      "source": "한겨레",
-     "title": "국회 조희대 탄핵소추위원단 “헌재에 주 2~3회 집중 심리 요청하겠다”",
-     "link": "https://www.hani.co.kr/arti/politics/politics_general/1293706.html"
+     "title": "이 대통령 “핵잠 건조 절차 이미 시작…미국서 핵연료 도입 절차 협의 중”",
+     "link": "https://www.hani.co.kr/arti/politics/bluehouse/1293750.html"
     },
     {
      "source": "연합뉴스",
-     "title": "與, 성탄절에 \"권한엔 큰 책임\"…국힘은 \"헌정질서 돌아보게 돼\"",
-     "link": "https://www.yna.co.kr/view/AKR20261225028100001"
+     "title": "JFS이행 공감대, 한미 이견 없다지만…발표 차에 협의향방 주목",
+     "link": "https://www.yna.co.kr/view/AKR20261226017900504"
     },
     {
-     "source": "SBS",
-     "title": "민주당, 성탄절에 \"권한엔 큰 책임\"…국힘은 \"헌정질서 돌아보게 돼\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909692&plink=RSSLINK&cooper=RSSREADER"
+     "source": "연합뉴스",
+     "title": "JFS이행 공감대, 한미 이견 없다지만…발표 차에 협의향방 주목(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261226017951504"
     },
     {
-     "source": "SBS",
-     "title": "\"대학생들을 어린애 취급\" vs \"내란 사과부터\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909932&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "source": "SBS",
-     "title": "\"어린애 취급한다\" vs \"내란 사과부터 하라\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910088&plink=RSSLINK&cooper=RSSREADER"
+     "source": "연합뉴스",
+     "title": "연간 200건 하던 한미연합훈련, 작년 130·올해 150여건으로 '뚝'",
+     "link": "https://www.yna.co.kr/view/AKR20261224157600504"
     }
    ]
   },
   {
    "category": "정치",
-   "headline": "한은 세종 이전 놓고 민주당과 한은 노조 충돌",
-   "body": "2차 공공기관 지방 이전 발표 이후 한국은행 노조가 본점 세종 이전에 반발하자 민주당이 공세에 나섰다. 민주당은 '무엇을 지키기 위해 죽창을 드나'라고 비판했고, 박성준 수석대변인은 지방은 한은의 무덤이 아니며 독립성 훼손 주장은 설득력이 없다고 했다. 노조가 지키려는 것이 독립성인지 소재지인지 묻는 논평도 나왔다.",
-   "image": "https://flexible.img.hani.co.kr/flexible/normal/300/180/imgdb/child/2026/1225/17981880432116_20261225501423.webp",
+   "headline": "대통령, 일몰법 필리버스터 철회 요청…여야 29일 대치 예고",
+   "body": "이재명 대통령은 26일 엑스(X)에 글을 올려 국민의힘 지도부에 청년고용촉진법 등 연내 일몰되는 법안에 대한 필리버스터 방침을 철회해 달라고 요청했다. 국민의힘 정점식 원내대표는 이에 대해 대통령이 탄핵 입장부터 표명하라고 맞받았고, 장동혁 대표 등 야권에서는 '비겁'이라는 반응도 나왔다. 여야는 29일 필리버스터 대치를 벌일 전망이며, 서로 일몰법이 처리되지 않으면 상대 탓이라는 공방을 이어가고 있다. 한편 '일터기본법'은 연내 입법이 무산됐고 근로자추정제도 해를 넘기게 됐다.",
+   "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122410990001300_P2.jpg",
    "outlets": 3,
    "sources": [
+    {
+     "source": "연합뉴스",
+     "title": "李대통령, 국힘에 \"청년고용법 등 일몰법 필버 철회 간절히 요청\"",
+     "link": "https://www.yna.co.kr/view/AKR20261226028400001"
+    },
+    {
+     "source": "SBS",
+     "title": "이 대통령, 국힘에 \"청년고용법 등 일몰법 필버 철회 요청\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910374&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "李대통령, 국힘에 '필버 철회' 요청…'한은 이전 반대' 비판도(종합2보)",
+     "link": "https://www.yna.co.kr/view/AKR20261226028452001"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "정점식, 李대통령 '필버 중단 요청'에 \"탄핵 입장부터 표명하라\"",
+     "link": "https://www.yna.co.kr/view/AKR20261226032000001"
+    },
+    {
+     "source": "SBS",
+     "title": "정점식, 이 대통령 '필버 중단 요청'에 \"탄핵 입장부터 표명하라\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910528&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "여야, 29일 필버 대치 예고…세밑 '일몰법 안되면 네 탓' 공방",
+     "link": "https://www.yna.co.kr/view/AKR20261226045200001"
+    },
     {
      "source": "한겨레",
-     "title": "민주 “한은 노조, 지키려는 게 독립성인가 소재지인가”…세종 이전 반대 비판",
-     "link": "https://www.hani.co.kr/arti/politics/politics_general/1293715.html"
+     "title": "이 대통령, 국힘에 “청년고용촉진법안 필리버스터 철회해달라”",
+     "link": "https://www.hani.co.kr/arti/politics/bluehouse/1293751.html"
     },
     {
      "source": "연합뉴스",
-     "title": "與, '세종 이전 반발' 한은 노사에 \"무엇 지키기 위해 죽창 드나\"",
-     "link": "https://www.yna.co.kr/view/AKR20261225047800001"
+     "title": "野, 李대통령 '필버중단 요청·한은이전 반대비판'에 \"비겁·찌질\"(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261226032051001"
     },
     {
-     "source": "경향신문",
-     "title": "민주당 박성준 “지방은 한은 무덤 아니다···‘독립성 훼손’ 설득력 없어”",
-     "link": "https://www.khan.co.kr/article/202612251636011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news"
+     "source": "연합뉴스",
+     "title": "'일터기본법' 연내 입법 결국 무산…'근로자추정제'도 해 넘겨",
+     "link": "https://www.yna.co.kr/view/AKR20261224162300530"
     }
    ]
   },
   {
    "category": "정치",
-   "headline": "송파 화재·진도 선박 충돌에 총리·대통령 긴급 지시",
-   "body": "한성숙 국무총리는 송파구 다세대주택 화재에 소방력과 장비를 총동원해 진화와 인명구조에 최선을 다하라고 지시했다. 진도군 인근 선박 충돌 사고에 대해서는 가용 자원을 총동원해 해양 오염 확산을 막겠다고 밝혔다. 이 대통령도 사고를 보고받고 오염 확산 방지와 안전 유의를 관계 부처에 당부했다.",
-   "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122404570001300_P2.jpg",
+   "headline": "여야 내부 균열: 민주당 대응 비판, 국힘 장동혁 체제 흔들",
+   "body": "민주당 이언주 의원은 대학생들의 주장을 무시하면 당이 고립된다며 폄훼성 발언을 경계했고, 당내에서는 김민석 대표의 대응을 두고 '무책임'이라는 비판도 나왔다. 국민의힘에서는 배현진 의원의 징계 무효 소송 승소를 계기로 비친한계에서도 조기 전당대회론이 나오며 장 대표 체제에 대한 반대 목소리가 커지고 있다. 일각에서는 장 대표를 뺀 신당이나 한동훈 신당 창당설도 거론된다. 한편 이호선 전 당무감사위원장은 한동훈 의원을 상대로 1억원 손해배상 소송을 냈고, 한 의원 측은 '망상 소송'이라고 반박했다.",
+   "image": "https://img.khan.co.kr/news/2026/12/26/rcv.YNA.20261019.PYH2026101917090005300_P1.jpg",
    "outlets": 3,
    "sources": [
     {
+     "source": "경향신문",
+     "title": "이언주 “대학생들 주장 ‘읽씹’하면 민주당 고립…집권 더욱 어려워질 수도”",
+     "link": "https://www.khan.co.kr/article/202612262051001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news"
+    },
+    {
      "source": "연합뉴스",
-     "title": "韓총리, 송파구 화재에 \"가용 소방력·장비 총동원\" 긴급지시",
-     "link": "https://www.yna.co.kr/view/AKR20261225050600001"
+     "title": "與이언주 \"대학생 다수가 당 비판…각종 '폄훼' 실언에 답답\"",
+     "link": "https://www.yna.co.kr/view/AKR20261226049500001"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "탄핵 국면전환만 기다리나…김민석 리더십에 일각 \"무책임\" 비판",
+     "link": "https://www.yna.co.kr/view/AKR20261226040100001"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "非친한계서도 조기전대론…국힘 일각서 고개 드는 長체제 비토론",
+     "link": "https://www.yna.co.kr/view/AKR20261226045700001"
+    },
+    {
+     "source": "한겨레",
+     "title": "보수 야권 ‘창당설’ 솔솔…“장동혁 뺀 신당” “한동훈 신당”",
+     "link": "https://www.hani.co.kr/arti/politics/assembly/1293740.html"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "'당게 조사' 이호선, 한동훈에 1억 손배소…韓측 \"망상 소송\"",
+     "link": "https://www.yna.co.kr/view/AKR20261226050300001"
     },
     {
      "source": "경향신문",
-     "title": "한성숙, 송파구 화재에 “가용 소방력·장비 총동원” 긴급지시",
-     "link": "https://www.khan.co.kr/article/202612251735001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "韓총리, 진도 선박충돌에 \"가용자원 총동원해 오염 확산 막겠다\"",
-     "link": "https://www.yna.co.kr/view/AKR20261225029100001"
-    },
-    {
-     "source": "SBS",
-     "title": "한 총리, 진도 선박충돌에 \"가용자원 총동원해 오염 확산 막겠다\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909735&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "source": "SBS",
-     "title": "이 대통령, 진도 해상 선박 충돌에 \"오염 확산 방지…안전 유의\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909619&plink=RSSLINK&cooper=RSSREADER"
+     "title": "‘당원게시판’ 조사한 이호선, 한동훈에 1억 손배소…한동훈 측 “근거 없는 망상”",
+     "link": "https://www.khan.co.kr/article/202612262133001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news"
     }
    ]
   },
   {
    "category": "정치",
-   "headline": "이 대통령 '모두의 AI' 독려, 안보실은 연말 사이버공격 대비",
-   "body": "이재명 대통령은 25일 엑스에서 외신이 주목한다는 기사를 공유하며 모든 것을 해외 무료 AI에 의존하다가는 안 된다는 취지로 '모두의 AI' 사용을 독려했다. 국가안보실은 연말연시 연휴 중 사이버공격을 막기 위해 과기정통부·국정원·국방부 등과 함께 민관군 대응을 강화한다고 밝혔다.",
-   "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122410810001300_P2.jpg",
-   "outlets": 3,
-   "sources": [
-    {
-     "source": "연합뉴스",
-     "title": "李대통령 \"잘 키우면 열 끌로드 안부럽다\"…'모두의AI' 독려",
-     "link": "https://www.yna.co.kr/view/AKR20261225036800001"
-    },
-    {
-     "source": "SBS",
-     "title": "이 대통령 \"잘 키우면 열 끌로드 안부럽다\"…'모두의AI' 독려",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909797&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "source": "경향신문",
-     "title": "이 대통령 “잘 키운 ‘모두아이’, 열 클로드 안 부럽다”",
-     "link": "https://www.khan.co.kr/article/202612251505001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "국가안보실, 연말연시 사이버공격 대비 강화…\"조기 탐지·차단\"",
-     "link": "https://www.yna.co.kr/view/AKR20261225037500001"
-    },
-    {
-     "source": "SBS",
-     "title": "국가안보실, 연말연시 사이버공격 대비 강화…\"조기 탐지·차단\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909796&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
-   "category": "정치",
-   "headline": "대학가·중고생 반대 행동 확산",
-   "body": "탄핵소추안 가결을 규탄하는 대학가 움직임이 전국으로 번지고 있다. 부산지역 대학가에서 학생총회가 추진되고 있고, 명지대는 28~29일, 원광대 총학생회는 30일 학생총회를 예고했다. 중고생들도 27일 낮 국회 앞에서 '청소년 교복행진'을 열기로 했다.",
-   "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122200120005100_P2.jpg",
+   "headline": "북한 김정은, 삼지연 스키장 준공식에 딸 주애와 참석",
+   "body": "조선중앙통신은 김정은이 백두산 부근 삼지연시의 스키관광단지 준공식에 참석했다고 26일 보도했다. 김 위원장은 이번 사업이 당의 건설 지도 방침의 정당성을 입증했다고 밝혔다. 딸 주애가 스키를 타는 모습도 공개됐다.",
+   "image": "https://flexible.img.hani.co.kr/flexible/normal/300/180/imgdb/child/2026/1226/53_17982501270106_20261226500215.webp",
    "outlets": 2,
    "sources": [
     {
-     "source": "연합뉴스",
-     "title": "부산 대학가도 대법원장 탄핵소추 규탄 학생총회 확산",
-     "link": "https://www.yna.co.kr/view/AKR20261224059300051"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "명지대, '대법원장 탄핵 규탄' 학생총회 28∼29일 예고",
-     "link": "https://www.yna.co.kr/view/AKR20261225020800004"
+     "source": "한겨레",
+     "title": "김정은, 삼지연 스키장 준공식 참석…김주애, 얼굴 드러내고 스키 타",
+     "link": "https://www.hani.co.kr/arti/politics/defense/1293746.html"
     },
     {
      "source": "SBS",
-     "title": "중고생도 '탄핵 반대'…27일 낮 국회 앞 행진",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909943&plink=RSSLINK&cooper=RSSREADER"
+     "title": "흐뭇한 김정은 옆 열렬 박수…'김주애 스키샷' 또 꺼냈다",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910586&plink=RSSLINK&cooper=RSSREADER"
     },
     {
-     "source": "연합뉴스",
-     "title": "원광대 총학, 30일 '대법원장 탄핵 규탄' 임시총회",
-     "link": "https://www.yna.co.kr/view/AKR20261226005800055"
-    }
-   ]
-  },
-  {
-   "category": "정치",
-   "headline": "조작기소특검 인력난, 군부대 경비 민간 투입",
-   "body": "윤석열 정부 검찰의 조작 수사·기소 의혹을 수사하는 이임성 특검팀이 지원자 부족과 강제 차출 논란 등 구인난을 겪고 있다. 군은 병역자원 감소에 대응해 내년부터 육군 학교기관 2곳에서 민간 인력을 군부대 경비에 시범 투입한다.",
-   "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/21/PYH2026122110150001300_P2.jpg",
-   "outlets": 1,
-   "sources": [
-    {
-     "source": "연합뉴스",
-     "title": "조작기소특검 '구인난' 현실화…지원자 부족·강제차출 잡음",
-     "link": "https://www.yna.co.kr/view/AKR20261225053700004"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "내년부터 군부대 경비에 민간 투입…육군 학교기관 2곳 시범사업",
-     "link": "https://www.yna.co.kr/view/AKR20261225064100504"
+     "source": "SBS",
+     "title": "모피 장식 코트 입고 활강…또 김주애 단독샷 공개한 북한",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910322&plink=RSSLINK&cooper=RSSREADER"
     }
    ]
   }
  ],
  "links": [
-  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909115&plink=RSSLINK&cooper=RSSREADER",
-  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909116&plink=RSSLINK&cooper=RSSREADER",
-  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909117&plink=RSSLINK&cooper=RSSREADER",
-  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909129&plink=RSSLINK&cooper=RSSREADER",
-  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909130&plink=RSSLINK&cooper=RSSREADER",
-  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909576&plink=RSSLINK&cooper=RSSREADER",
-  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909604&plink=RSSLINK&cooper=RSSREADER",
-  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909619&plink=RSSLINK&cooper=RSSREADER",
-  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909692&plink=RSSLINK&cooper=RSSREADER",
-  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909728&plink=RSSLINK&cooper=RSSREADER",
-  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909735&plink=RSSLINK&cooper=RSSREADER",
-  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909736&plink=RSSLINK&cooper=RSSREADER",
-  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909796&plink=RSSLINK&cooper=RSSREADER",
-  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909797&plink=RSSLINK&cooper=RSSREADER",
-  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909818&plink=RSSLINK&cooper=RSSREADER",
-  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909931&plink=RSSLINK&cooper=RSSREADER",
-  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909932&plink=RSSLINK&cooper=RSSREADER",
-  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909943&plink=RSSLINK&cooper=RSSREADER",
-  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910087&plink=RSSLINK&cooper=RSSREADER",
-  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910088&plink=RSSLINK&cooper=RSSREADER",
-  "https://www.hani.co.kr/arti/politics/assembly/1293672.html",
-  "https://www.hani.co.kr/arti/politics/bluehouse/1293654.html",
-  "https://www.hani.co.kr/arti/politics/bluehouse/1293725.html",
-  "https://www.hani.co.kr/arti/politics/polibar/1293698.html",
-  "https://www.hani.co.kr/arti/politics/politics_general/1293661.html",
-  "https://www.hani.co.kr/arti/politics/politics_general/1293662.html",
-  "https://www.hani.co.kr/arti/politics/politics_general/1293684.html",
-  "https://www.hani.co.kr/arti/politics/politics_general/1293704.html",
-  "https://www.hani.co.kr/arti/politics/politics_general/1293706.html",
-  "https://www.hani.co.kr/arti/politics/politics_general/1293711.html",
-  "https://www.hani.co.kr/arti/politics/politics_general/1293715.html",
-  "https://www.khan.co.kr/article/202612251015001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news",
-  "https://www.khan.co.kr/article/202612251346001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news",
-  "https://www.khan.co.kr/article/202612251405001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news",
-  "https://www.khan.co.kr/article/202612251407001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news",
-  "https://www.khan.co.kr/article/202612251434001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news",
-  "https://www.khan.co.kr/article/202612251459001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news",
-  "https://www.khan.co.kr/article/202612251505001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news",
-  "https://www.khan.co.kr/article/202612251624001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news",
-  "https://www.khan.co.kr/article/202612251636011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news",
-  "https://www.khan.co.kr/article/202612251641001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news",
-  "https://www.khan.co.kr/article/202612251709001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news",
-  "https://www.khan.co.kr/article/202612251735001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news",
-  "https://www.khan.co.kr/article/202612251822001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news",
-  "https://www.yna.co.kr/view/AKR20261224059300051",
-  "https://www.yna.co.kr/view/AKR20261224141300056",
-  "https://www.yna.co.kr/view/AKR20261225020800004",
-  "https://www.yna.co.kr/view/AKR20261225024000001",
-  "https://www.yna.co.kr/view/AKR20261225026000001",
-  "https://www.yna.co.kr/view/AKR20261225026051001",
-  "https://www.yna.co.kr/view/AKR20261225028100001",
-  "https://www.yna.co.kr/view/AKR20261225029100001",
-  "https://www.yna.co.kr/view/AKR20261225030900704",
-  "https://www.yna.co.kr/view/AKR20261225032100504",
-  "https://www.yna.co.kr/view/AKR20261225033700001",
-  "https://www.yna.co.kr/view/AKR20261225036100704",
-  "https://www.yna.co.kr/view/AKR20261225036800001",
-  "https://www.yna.co.kr/view/AKR20261225037500001",
-  "https://www.yna.co.kr/view/AKR20261225040700001",
-  "https://www.yna.co.kr/view/AKR20261225042900001",
-  "https://www.yna.co.kr/view/AKR20261225047800001",
-  "https://www.yna.co.kr/view/AKR20261225050600001",
-  "https://www.yna.co.kr/view/AKR20261225053700004",
-  "https://www.yna.co.kr/view/AKR20261225054300001",
-  "https://www.yna.co.kr/view/AKR20261225064100504",
-  "https://www.yna.co.kr/view/AKR20261226005800055"
+  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910270&plink=RSSLINK&cooper=RSSREADER",
+  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910322&plink=RSSLINK&cooper=RSSREADER",
+  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910323&plink=RSSLINK&cooper=RSSREADER",
+  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910366&plink=RSSLINK&cooper=RSSREADER",
+  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910374&plink=RSSLINK&cooper=RSSREADER",
+  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910487&plink=RSSLINK&cooper=RSSREADER",
+  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910489&plink=RSSLINK&cooper=RSSREADER",
+  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910499&plink=RSSLINK&cooper=RSSREADER",
+  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910528&plink=RSSLINK&cooper=RSSREADER",
+  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910534&plink=RSSLINK&cooper=RSSREADER",
+  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910583&plink=RSSLINK&cooper=RSSREADER",
+  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910585&plink=RSSLINK&cooper=RSSREADER",
+  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910586&plink=RSSLINK&cooper=RSSREADER",
+  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910608&plink=RSSLINK&cooper=RSSREADER",
+  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910620&plink=RSSLINK&cooper=RSSREADER",
+  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910631&plink=RSSLINK&cooper=RSSREADER",
+  "https://www.hani.co.kr/arti/politics/administration/1293757.html",
+  "https://www.hani.co.kr/arti/politics/assembly/1293740.html",
+  "https://www.hani.co.kr/arti/politics/assembly/1293760.html",
+  "https://www.hani.co.kr/arti/politics/bluehouse/1293750.html",
+  "https://www.hani.co.kr/arti/politics/bluehouse/1293751.html",
+  "https://www.hani.co.kr/arti/politics/bluehouse/1293754.html",
+  "https://www.hani.co.kr/arti/politics/bluehouse/1293759.html",
+  "https://www.hani.co.kr/arti/politics/bluehouse/1293765.html",
+  "https://www.hani.co.kr/arti/politics/defense/1293746.html",
+  "https://www.hani.co.kr/arti/politics/defense/1293749.html",
+  "https://www.khan.co.kr/article/202612260844001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news",
+  "https://www.khan.co.kr/article/202612260900011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news",
+  "https://www.khan.co.kr/article/202612260912001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news",
+  "https://www.khan.co.kr/article/202612261105001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news",
+  "https://www.khan.co.kr/article/202612261136001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news",
+  "https://www.khan.co.kr/article/202612261339001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news",
+  "https://www.khan.co.kr/article/202612261409001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news",
+  "https://www.khan.co.kr/article/202612261424001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news",
+  "https://www.khan.co.kr/article/202612261445011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news",
+  "https://www.khan.co.kr/article/202612261510001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news",
+  "https://www.khan.co.kr/article/202612261643001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news",
+  "https://www.khan.co.kr/article/202612261659001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news",
+  "https://www.khan.co.kr/article/202612261824001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news",
+  "https://www.khan.co.kr/article/202612262051001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news",
+  "https://www.khan.co.kr/article/202612262133001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news",
+  "https://www.yna.co.kr/view/AKR20261224134100061",
+  "https://www.yna.co.kr/view/AKR20261224154500001",
+  "https://www.yna.co.kr/view/AKR20261224157600504",
+  "https://www.yna.co.kr/view/AKR20261224162300530",
+  "https://www.yna.co.kr/view/AKR20261225062800030",
+  "https://www.yna.co.kr/view/AKR20261226017900504",
+  "https://www.yna.co.kr/view/AKR20261226017951504",
+  "https://www.yna.co.kr/view/AKR20261226024300001",
+  "https://www.yna.co.kr/view/AKR20261226024351001",
+  "https://www.yna.co.kr/view/AKR20261226028400001",
+  "https://www.yna.co.kr/view/AKR20261226028451001",
+  "https://www.yna.co.kr/view/AKR20261226028452001",
+  "https://www.yna.co.kr/view/AKR20261226028500001",
+  "https://www.yna.co.kr/view/AKR20261226031200001",
+  "https://www.yna.co.kr/view/AKR20261226032000001",
+  "https://www.yna.co.kr/view/AKR20261226032051001",
+  "https://www.yna.co.kr/view/AKR20261226035700001",
+  "https://www.yna.co.kr/view/AKR20261226039600001",
+  "https://www.yna.co.kr/view/AKR20261226040100001",
+  "https://www.yna.co.kr/view/AKR20261226041100001",
+  "https://www.yna.co.kr/view/AKR20261226043000004",
+  "https://www.yna.co.kr/view/AKR20261226044800505",
+  "https://www.yna.co.kr/view/AKR20261226045200001",
+  "https://www.yna.co.kr/view/AKR20261226045700001",
+  "https://www.yna.co.kr/view/AKR20261226049500001",
+  "https://www.yna.co.kr/view/AKR20261226050300001",
+  "https://www.yna.co.kr/view/AKR20261226052300004",
+  "https://www.yna.co.kr/view/AKR20261227002600053"
  ]
 }
