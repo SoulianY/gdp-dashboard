@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-27T16:21:37.119903+09:00",
- "overview": "SK하이닉스가 HBM4E 8단 양산에 들어갔다. 네이버클라우드·오리온·연세대 등 해킹·정보유출이 잇따랐고, 쿠바와 미국의 긴장이 고조됐다.",
+ "generated_at": "2026-12-27T20:22:10.854881+09:00",
+ "overview": "SK하이닉스가 HBM4E 8단 양산을 시작했다. 삼성전자와 토스 등 협력사 해킹으로 개인정보가 유출됐고 중수청이 수사에 나섰다. 수도권에 대설주의보가 내려 28일 출근길 빙판 주의가 필요하다.",
  "stories": [
   {
-   "category": "IT·과학",
-   "headline": "SK하이닉스, HBM4E 8단 업계 첫 양산 돌입",
-   "body": "SK하이닉스가 7세대 고대역폭메모리 HBM4E 개발을 마치고 8단 제품 양산에 들어갔다고 27일 밝혔다. 경향신문은 내년 글로벌 HBM 시장에서 선두를 삼성전자에 내줄 것이란 관측이 나오는 가운데 나온 승부수로 풀이했다. 이번 양산으로 AI 메모리 주도권 경쟁이 한층 고조될 것으로 전망된다.",
+   "category": "경제",
+   "headline": "SK하이닉스, 차세대 HBM4E 8단 양산 돌입",
+   "body": "SK하이닉스는 27일 7세대 고대역폭메모리 HBM4E 개발을 마치고 양산을 시작한다고 밝혔다. 8단 제품 양산은 세계 최초라는 보도다. 경향신문은 이번 양산으로 차세대 메모리 경쟁이 한층 고조됐다고 전했다.",
    "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/27/AKR20261227012800003_01_i_P2.jpg",
    "outlets": 4,
    "sources": [
@@ -38,96 +38,57 @@
      "source": "한겨레",
      "title": "SK하이닉스, 차세대 메모리 ‘HBM4E’ 8단 양산 개시",
      "link": "https://www.hani.co.kr/arti/economy/marketing/1293787.html"
-    }
-   ]
-  },
-  {
-   "category": "IT·과학",
-   "headline": "네이버클라우드·오리온·연세대·코인베이스, 해킹과 정보유출 잇따라",
-   "body": "네이버클라우드의 공공기관용 클라우드 서비스 침해사고로 고객사 200여 곳이 영향을 받았고, 회사는 해커 형사고소를 추진한다. 오리온은 23~24일 협력사 포털과 내부 시스템이 해킹돼 이름·주민번호 등 개인정보 2,440건이 유출됐다. 연세대에서는 외부인의 불법 접근으로 주민등록번호·계좌번호가 유출돼 수사를 의뢰했고, 한겨레는 두 달 만에 또 발생한 사고라고 전했다. 해외에서는 코인베이스가 25일(현지시간) 해킹으로 1천억원대 자금이 유출된 것으로 추정된다.",
-   "image": "https://img.yna.co.kr/photo/cms/2022/06/02/05/PCM20220602000005990_P2.jpg",
-   "outlets": 3,
-   "sources": [
-    {
-     "source": "연합뉴스",
-     "title": "네이버클라우드 해킹에 공공 200여곳 영향…해커 형사고소 추진",
-     "link": "https://www.yna.co.kr/view/AKR20261227029200017"
     },
     {
-     "source": "SBS",
-     "title": "네이버클라우드 해킹에 공공 200여 곳 영향…해커 형사고소 추진",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911241&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "오리온 협력사 포털·내부 시스템 해킹…개인정보 2천440건 유출",
-     "link": "https://www.yna.co.kr/view/AKR20261227016300030"
-    },
-    {
-     "source": "SBS",
-     "title": "오리온 협력사 포털·내부 시스템 해킹…개인정보 2천440건 유출",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911220&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "source": "한겨레",
-     "title": "오리온 협력사 포털 등 해킹…이름·주민번호 포함 2440건 유출",
-     "link": "https://www.hani.co.kr/arti/economy/economy_general/1293790.html"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "연세대서 계좌번호 등 개인정보 유출 사고…수사 의뢰",
-     "link": "https://www.yna.co.kr/view/AKR20261227026000004"
-    },
-    {
-     "source": "SBS",
-     "title": "연세대서 계좌번호 등 개인정보 유출…\"인원 특정 못해\" 수사 의뢰",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911168&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "source": "한겨레",
-     "title": "연세대, 두 달 만에 또 졸업생 등 개인정보 유출…수사 의뢰",
-     "link": "https://www.hani.co.kr/arti/society/society_general/1293810.html"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "코인베이스 성탄절에 해킹당해…1천억원대 유출 추정",
-     "link": "https://www.yna.co.kr/view/AKR20261227026900002"
-    },
-    {
-     "source": "SBS",
-     "title": "코인베이스 성탄절에 해킹당해…1천억 원대 유출 추정",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911229&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
-   "category": "국제",
-   "headline": "나이지리아 성탄 구호식량 배급 현장서 이틀 연속 압사",
-   "body": "나이지리아에서 성탄절 구호식량을 받으려는 인파가 몰려 이틀 연속 압사 사고가 났다. 연합뉴스와 SBS는 20명 사망으로, 한겨레는 이틀간 39명 사망으로 집계해 보도했다.",
-   "image": "https://img.sbs.co.kr/newimg/news/20261227/202253694.jpg",
-   "outlets": 3,
-   "sources": [
-    {
-     "source": "연합뉴스",
-     "title": "성탄 구호식량 받으려다 20명 압사…나이지리아서 연이틀 참사",
-     "link": "https://www.yna.co.kr/view/AKR20261226052000109"
-    },
-    {
-     "source": "SBS",
-     "title": "성탄 구호식량 받으려다 20명 압사…나이지리아서 연이틀 참사",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910718&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "source": "한겨레",
-     "title": "‘성탄절 참변’ 나이지리아…구호식량 받으려다 이틀간 39명 압사",
-     "link": "https://www.hani.co.kr/arti/international/international_general/1293819.html"
+     "source": "경향신문",
+     "title": "하이닉스, 차세대 ‘HBM4E’ 업계 첫 양산",
+     "link": "https://www.khan.co.kr/article/202612271949035/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news"
     }
    ]
   },
   {
    "category": "사회",
-   "headline": "세월호 수습비 구상 조항 헌재 합헌…유병언 일가 부담",
-   "body": "헌법재판소가 지난 23일 세월호피해지원특별법 42조 2항 등에 대한 위헌법률심판제청 사건에서 재판관 9인 전원일치로 합헌 결정을 내렸다. 국가가 지출한 보상금과 수습비용을 사고 원인 제공자에게 구상할 수 있다는 내용이다. SBS는 유병언 일가에 청구되는 수습비가 1,700억 원이라고 전했다.",
+   "headline": "협력사·보안업체 해킹으로 삼성전자·토스 임직원 정보 유출",
+   "body": "삼성전자 반도체(DS) 부문 협력사가 해킹돼 삼성전자 임직원 개인정보 1625건이 유출됐고, 개인정보보호위원회가 지난 23일 조사에 착수했다. 경향신문과 한겨레는 해커가 협력사에서 훔친 접속 인증서로 업무용 클라우드에 침입했다고 보도했다. 토스도 이용 중인 외부 보안 솔루션 업체가 해킹당해 계열사·제휴업체 임직원 개인정보가 지난 24일 유출된 것으로 파악됐다. 중대범죄수사청은 한국거래소·산업은행·공소청 등 5개 국가 핵심 기반을 노린 해킹 사건에 대해 내사·수사에 착수했다.",
+   "image": "https://flexible.img.hani.co.kr/flexible/normal/300/180/imgdb/child/2026/1227/53_17983531774707_20261227501398.webp",
+   "outlets": 4,
+   "sources": [
+    {
+     "source": "경향신문",
+     "title": "삼성전자, 협력사 해킹에 개인정보 1600여건 유출···개보위 조사 착수",
+     "link": "https://www.khan.co.kr/article/202612271749001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news"
+    },
+    {
+     "source": "한겨레",
+     "title": "[단독] 삼성전자도 뚫렸다, 반도체 협력사 ‘해킹’ 여파…개인정보 1625건 유출",
+     "link": "https://www.hani.co.kr/arti/economy/economy_general/1293821.html"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "토스도 해킹 피해…계열사·제휴업체 임직원 개인정보 유출",
+     "link": "https://www.yna.co.kr/view/AKR20261227055700017"
+    },
+    {
+     "source": "SBS",
+     "title": "토스도 해킹 피해…계열사·제휴업체 임직원 개인정보 유출",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911472&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "중수청, 공소청 등 5개 '국가핵심기반' 해킹 내사·수사 착수",
+     "link": "https://www.yna.co.kr/view/AKR20261227043300004"
+    },
+    {
+     "source": "SBS",
+     "title": "중수청, 한국거래소·산업은행·공소청 등 5개 기관 해킹 사건 내사·수사 착수",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911389&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
+   "category": "사회",
+   "headline": "헌재, 세월호 수습비용 유병언 일가 구상 조항 합헌",
+   "body": "헌법재판소는 세월호 참사 보상금·수습비용을 사고 원인 제공자에게 청구할 수 있도록 한 세월호피해지원특별법 조항을 합헌으로 판단했다. 경향신문에 따르면 헌재는 지난 23일 재판관 9인 전원일치로 결정했다. SBS는 유병언 일가에 청구된 수습비가 1,700억 원이라고 전했다.",
    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122407500001300_P2.jpg",
    "outlets": 3,
    "sources": [
@@ -145,14 +106,19 @@
      "source": "SBS",
      "title": "유병언 일가에 세월호 수습비 1,700억 내게 한 법…헌재 \"합헌\"",
      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911137&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "source": "경향신문",
+     "title": "유병언 일가에 참사 수습 비용 ‘구상권’…헌재 “세월호피해지원특별법 조항 합헌”",
+     "link": "https://www.khan.co.kr/article/202612272005025/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news"
     }
    ]
   },
   {
    "category": "사회",
    "headline": "경주시 공무원, 캄보디아서 인신매매 혐의로 보름 넘게 구금",
-   "body": "경주시 농촌인력지원팀장 A씨가 계절근로자를 데려오기 위해 지난 11일 캄보디아로 출국했다가 현지 당국에 인신매매 혐의로 구금돼 보름 넘게 귀국하지 못하고 있다. 경향신문에 따르면 동행한 협력업체 한국인 직원과 캄보디아인 통역도 함께 구금됐다.",
-   "image": "https://img.sbs.co.kr/newimg/news/20250219/202041636.jpg",
+   "body": "계절근로자를 데려오려 지난 11일 캄보디아로 출국한 경주시 농촌인력지원팀장이 현지에서 인신매매 혐의로 구금돼 보름 넘게 귀국하지 못하고 있다. 동행한 협력업체 직원과 캄보디아인 통역도 함께 구금된 것으로 전해졌다. 구금 사실은 뒤늦게 알려졌다.",
+   "image": "https://img.sbs.co.kr/newimg/news/20261227/202253775.jpg",
    "outlets": 3,
    "sources": [
     {
@@ -161,190 +127,284 @@
      "link": "https://www.yna.co.kr/view/AKR20261227039100053"
     },
     {
-     "source": "SBS",
-     "title": "업무차 캄보디아 갔다가…인신매매 혐의로 구금된 공무원",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911299&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
      "source": "경향신문",
      "title": "계절노동자 데리러 갔다가···경주시 공무원, 캄보디아서 인신매매 혐의로 구금",
      "link": "https://www.khan.co.kr/article/202612271611001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news"
+    },
+    {
+     "source": "SBS",
+     "title": "계절근로자 데리러 간 경주시 공무원, 캄보디아서 인신매매 혐의로 구금",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911327&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "source": "SBS",
+     "title": "근로자 데리러 간 경주시 공무원, 캄보디아서 구금",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911340&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "source": "SBS",
+     "title": "업무차 캄보디아 갔다가…인신매매 혐의로 구금된 공무원",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911299&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
+   "category": "사회",
+   "headline": "조희대 대법원장 탄핵소추 규탄 확산…중고생 2100명 국회 앞 행진",
+   "body": "중·고등학생 2100명이 27일 국회 앞에서 '12·27 청소년 교복행진'을 열고 조희대 대법원장 탄핵소추를 규탄했다. 동국대에서는 학생총회가 소집돼 탄핵소추 규탄 결의안을 채택했다. 경향신문은 대학생에 이어 중·고교생 일부도 집단행동에 나선 것이라고 전했다.",
+   "image": "https://img.sbs.co.kr/newimg/news/20261227/202253779.jpg",
+   "outlets": 2,
+   "sources": [
+    {
+     "source": "경향신문",
+     "title": "“교과서 속 삼권분립 지켜라”···중·고교생 2100명, 맹추위 속 ‘조희대 탄핵 규탄’ 행진",
+     "link": "https://www.khan.co.kr/article/202612271644001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news"
+    },
+    {
+     "source": "SBS",
+     "title": "\"교과서 속 삼권분립 지켜내자\"…국회 앞 중고생 2100명",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911338&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "source": "SBS",
+     "title": "\"교과서 속 삼권분립 지켜내자\"…중고생 2100명 거리로",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911318&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
+   "category": "사회",
+   "headline": "수도권 대설주의보…28일 출근길 빙판 우려",
+   "body": "27일 오후부터 28일 아침까지 수도권 등 중부지방과 전라권을 중심으로 눈이 내린다. 서울 동남·동북·서북권에 대설주의보가 발효됐고, 인천시는 비상근무 1단계에 들어갔다. 코레일은 28일 출근 시간대 수도권 전철을 13회 추가 운행한다.",
+   "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122703550001300_P2.jpg",
+   "outlets": 2,
+   "sources": [
+    {
+     "source": "연합뉴스",
+     "title": "월요일 출근길 '빙판' 조심…오늘 오후부터 중부 중심 눈",
+     "link": "https://www.yna.co.kr/view/AKR20261227026700530"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "[날씨] 월요일 아침까지 중부·전라권 눈…출근길 빙판 주의",
+     "link": "https://www.yna.co.kr/view/AKR20261227049600004"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "제주도 산지에 대설주의보",
+     "link": "https://www.yna.co.kr/view/AKR20261227027600527"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "인천 옹진에 대설주의보",
+     "link": "https://www.yna.co.kr/view/AKR20261227028300527"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "경기 안산에 대설주의보",
+     "link": "https://www.yna.co.kr/view/AKR20261227030000527"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "충남 당진에 대설주의보",
+     "link": "https://www.yna.co.kr/view/AKR20261227043900527"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "경기 부천에 대설주의보",
+     "link": "https://www.yna.co.kr/view/AKR20261227044800527"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "서울 전역에 대설주의보",
+     "link": "https://www.yna.co.kr/view/AKR20261227051500527"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "인천 남부 대설주의보 해제",
+     "link": "https://www.yna.co.kr/view/AKR20261227054400527"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "강원 인제산지·홍천산지에 대설주의보",
+     "link": "https://www.yna.co.kr/view/AKR20261227058300527"
+    },
+    {
+     "source": "경향신문",
+     "title": "인천시, 대설주의보·한파에 비상근무 돌입…“28일 출근길 결빙 주의”",
+     "link": "https://www.khan.co.kr/article/202612271658001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "'대설주의보' 인천시 비상근무 1단계…600여명 상황근무",
+     "link": "https://www.yna.co.kr/view/AKR20261227047400065"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "코레일, 내일 출근 시간대 수도권 전철 13회 추가 운행",
+     "link": "https://www.yna.co.kr/view/AKR20261227059000063"
+    },
+    {
+     "source": "경향신문",
+     "title": "코레일, 28일 출근 시간대 수도권 전철 13회 추가 운행",
+     "link": "https://www.khan.co.kr/article/202612271959001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news"
     }
    ]
   },
   {
    "category": "경제",
-   "headline": "하이닉스 ADR이 본주보다 40% 비싸게 거래돼 괴리율 논란",
-   "body": "SK하이닉스가 미국주식예탁증서(ADR)로 나스닥에 상장한 뒤 ADR 가격이 국내 보통주보다 약 40% 높은 상태다. 한겨레는 이 괴리가 올해 내내 이어졌다고 전했다. 연합뉴스는 괴리율이 확대된 배경을 짚었다.",
-   "image": "https://img.yna.co.kr/photo/yna/YH/2026/10/23/PYH2026102309880001300_P2.jpg",
+   "headline": "서울 아파트값 상승폭 4개월 연속 둔화, 하락 전망 확대",
+   "body": "KB부동산에 따르면 이달 중순 기준 서울 아파트값 상승폭이 4개월 연속 줄었다. 집값 하락 전망도 크게 늘었다.",
+   "image": "https://img.sbs.co.kr/newimg/news/20261227/202253774.jpg",
    "outlets": 2,
    "sources": [
     {
      "source": "연합뉴스",
-     "title": "하이닉스 ADR, 국내 본주보다 40% 비싸…괴리율 확대 왜?",
-     "link": "https://www.yna.co.kr/view/AKR20261225029600008"
+     "title": "서울 아파트 상승폭 4개월 연속 축소…집값 하락 전망 큰폭↑",
+     "link": "https://www.yna.co.kr/view/AKR20261227031600003"
     },
     {
-     "source": "한겨레",
-     "title": "하이닉스ADR, 올해 내내 본주보다 40% 비싸…괴리율 확대 왜?",
-     "link": "https://www.hani.co.kr/arti/economy/finance/1293794.html"
+     "source": "SBS",
+     "title": "서울 아파트 상승폭 4개월 연속 축소…하락 전망 확대",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911339&plink=RSSLINK&cooper=RSSREADER"
     }
    ]
   },
   {
    "category": "국제",
-   "headline": "쿠바 대통령 \"미국에 항복 없다\"…미군 집결에 긴장",
-   "body": "미겔 디아스카넬 쿠바 대통령이 미국의 군사작전 가능성이 커지는 가운데 다시 결사항전 의지를 밝혔다. 연합뉴스와 SBS는 미군 집결로 긴장이 고조되고 있다고 전했다.",
-   "image": "https://img.yna.co.kr/photo/etc/af/2026/12/20/PAF20261220081001009_P2.jpg",
+   "headline": "이스라엘, 베이루트 인근서 헤즈볼라 군사령관 제거",
+   "body": "이스라엘군이 26일 레바논 수도 베이루트 인근을 공습해 헤즈볼라 군사조직 고위 인사를 겨냥했다. 로이터를 인용한 연합뉴스는 군사령관을 제거했다고 전했고, 레바논 새 정부 들어 처음이라고 보도했다. 레바논 긴장이 고조되고 있다.",
+   "image": "https://img.yna.co.kr/photo/ap/2026/12/27/PAP20261227032501009_P2.jpg",
    "outlets": 2,
    "sources": [
     {
      "source": "연합뉴스",
-     "title": "쿠바 대통령 \"美에 항복 없을 것\"…군사작전 가능성에 긴장 고조",
-     "link": "https://www.yna.co.kr/view/AKR20261227023900009"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "쿠바 대통령 \"美에 항복 없을 것\"…미군 집결에 긴장 고조(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261227023951009"
+     "title": "이스라엘, 헤즈볼라 군사조직 고위인사 공습…레바논 긴장 고조",
+     "link": "https://www.yna.co.kr/view/AKR20261227005200009"
     },
     {
      "source": "SBS",
-     "title": "쿠바 대통령 \"미국에 항복 없을 것\"…미군 집결에 긴장 고조",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911169&plink=RSSLINK&cooper=RSSREADER"
+     "title": "이스라엘, 헤즈볼라 군사 조직 고위 인사 공습…레바논 긴장 고조",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910856&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "이스라엘, 레바논서 헤즈볼라 군사령관 제거…새정부 들어 처음(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261227005251009"
     }
    ]
   },
   {
-   "category": "경제",
-   "headline": "한은 \"내년 물가·성장·금융안정 종합 고려해 금리 결정\"",
-   "body": "한국은행은 내년 물가상승률이 상당 기간 목표 수준을 웃돌고 성장세는 견조할 것으로 전망했다. 이에 따라 물가·성장·금융안정을 종합적으로 고려해 기준금리를 결정하겠다고 밝혔다.",
-   "image": "https://img.yna.co.kr/photo/cms/2025/06/13/21/PCM20250613000021990_P2.jpg",
+   "category": "국제",
+   "headline": "카메룬 콘서트장 압사 사고로 최소 10명 사망",
+   "body": "카메룬 수도 야운데에서 26일 밤 프랑스 래퍼 티아콜라의 공연을 앞두고 관객이 몰려 압사 사고가 났다. 최소 10명이 숨졌다고 보도됐다.",
+   "image": "https://img.yna.co.kr/photo/etc/af/2026/12/27/PAF20261227057601009_P2.jpg",
    "outlets": 2,
    "sources": [
     {
      "source": "연합뉴스",
-     "title": "한은 \"내년 물가·성장·금융안정 종합 고려해 기준금리 결정\"",
-     "link": "https://www.yna.co.kr/view/AKR20261226048700002"
+     "title": "카메룬서 프랑스 래퍼 공연에 관객 몰려 압사사고…\"10명 사망\"",
+     "link": "https://www.yna.co.kr/view/AKR20261227055400099"
     },
     {
      "source": "SBS",
-     "title": "한은 \"내년 물가·성장·금융안정 종합 고려해 기준금리 결정\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911174&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "source": "SBS",
-     "title": "한은 \"내년 물가·성장·금융안정 종합 고려해 기준금리 결정\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911237&plink=RSSLINK&cooper=RSSREADER"
+     "title": "카메룬서 프랑스 래퍼 공연에 관객 몰려 압사 사고…\"최소 10명 사망\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911489&plink=RSSLINK&cooper=RSSREADER"
     }
    ]
   },
   {
-   "category": "경제",
-   "headline": "내년 1분기 제조업 전망은 하락, 수출은 개선 지속하나 둔화",
-   "body": "국내 제조기업들의 내년 1분기 경기 전망은 내수 부진과 원자잿값 상승으로 전 분기보다 하락했고, 10곳 중 7곳이 수비·비상 경영을 하겠다고 답했다. 반면 한국무역협회는 반도체 호황에 따른 수출 개선 흐름이 내년 1분기에도 이어지겠지만 올해 4분기보다는 둔화할 것으로 전망했다.",
-   "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121515720005100_P2.jpg",
+   "category": "IT·과학",
+   "headline": "정부 대국민 AI '모두의 AI', 엉뚱한 답변 개선 착수",
+   "body": "SK텔레콤·KT·카카오가 대국민 AI 서비스 '모두의 AI'의 답변 오류 개선에 나섰다. 이 서비스는 세차장에 걸어가라고 안내하는 등의 오류로 지적을 받았다. 서비스는 지난 15일 정식 출시됐다.",
+   "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121508480001300_P2.jpg",
    "outlets": 2,
    "sources": [
     {
      "source": "연합뉴스",
-     "title": "내년 1분기 제조업 경기전망↓…10곳 중 7곳 \"수비·비상 경영\"",
-     "link": "https://www.yna.co.kr/view/AKR20261227024900003"
+     "title": "세차장에 걸어가라던 '모두의 AI'…답변 오류 개선 나서",
+     "link": "https://www.yna.co.kr/view/AKR20261227046500017"
     },
     {
      "source": "SBS",
-     "title": "내년 1분기 제조업 경기전망↓…10곳 중 7곳 \"수비·비상 경영\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911240&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "무협 \"내년 1분기도 수출 개선 전망…올 4분기보다는 둔화\"",
-     "link": "https://www.yna.co.kr/view/AKR20261227017500003"
-    },
-    {
-     "source": "SBS",
-     "title": "무협 \"내년 1분기도 수출 개선 전망…올 4분기보다는 둔화\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911227&plink=RSSLINK&cooper=RSSREADER"
+     "title": "세차장에 걸어가라던 '모두의 AI'…답변 오류 개선 나서",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911402&plink=RSSLINK&cooper=RSSREADER"
     }
    ]
   },
   {
-   "category": "사회",
-   "headline": "천안 반도체 검사공장 신축 현장서 노동자 2명 추락사",
-   "body": "27일 오전 10시 44분께 충남 천안 성환읍 반도체 검사공장 신축 현장에서 노동자 2명이 추락해 숨졌다. 경향신문은 계단 설치 작업 중 건물 4층 높이에서 떨어졌고 경찰이 안전수칙 위반 여부를 수사한다고 전했다. 사망자 연령은 연합뉴스가 60대와 30대, 경향신문이 70대와 30대로 달리 보도했다.",
-   "image": "https://img.yna.co.kr/photo/cms/2025/07/25/36/PCM20250725000036990_P2.jpg",
+   "category": "스포츠",
+   "headline": "안드레예바, 사발렌카 꺾고 인천 '더 식스' 우승",
+   "body": "세계 2위 미라 안드레예바가 3위 아리나 사발렌카를 꺾고 인천에서 열린 '더 식스' 정상에 올랐다. 우승 상금은 50만 달러였다. 탁구 종합선수권에서는 권혁-유한나 조가 세계 1위 임종훈-신유빈 조를 꺾는 이변을 연출했다.",
+   "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/26/PYH2026122603270001300_P2.jpg",
    "outlets": 2,
    "sources": [
     {
      "source": "연합뉴스",
-     "title": "천안 반도체 검사공장 신축 현장서 노동자 2명 추락해 사망",
-     "link": "https://www.yna.co.kr/view/AKR20261227036800063"
+     "title": "세계 2위 안드레예바 vs 3위 사발렌카…'더 식스' 결승 격돌(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261226042551007"
+    },
+    {
+     "source": "SBS",
+     "title": "세계 2위 안드레예바 vs 3위 사발렌카…'더 식스' 결승 격돌",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910680&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "'19세' 안드레예바, 전 세계 1위 사발렌카 꺾고 '더 식스' 우승",
+     "link": "https://www.yna.co.kr/view/AKR20261227042400007"
+    },
+    {
+     "source": "SBS",
+     "title": "'19살' 안드레예바, '세계 2위' 사발렌카 꺾었다…'더 식스' 우승",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911342&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "10대 안드레예바, 사발렌카 꺾고 더 식스 우승…상금 50만달러(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261227042451007"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "권혁-유한나, 종합탁구선수권서 '세계 1위' 임종훈-신유빈 격파(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261227046851007"
+    },
+    {
+     "source": "SBS",
+     "title": "권혁-유한나, 종합탁구선수권서 '세계 1위' 임종훈-신유빈 격파",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911475&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
+   "category": "국제",
+   "headline": "사형 선고 하시나 전 방글라데시 총리 28일 귀국 시도",
+   "body": "반정부 시위대 유혈 진압 혐의로 사형을 선고받고 2년 넘게 인도에 머문 하시나 전 총리가 28일 귀국을 시도할 것으로 알려졌다. 국경 지역에서는 집권 BNP 지지자들이 귀국 반대 시위를 벌이고 있고, 지지자들은 귀국 허용을 요구하고 있다. 경향신문은 충돌 가능성을 제기했다.",
+   "image": "https://img.khan.co.kr/news/2026/12/27/rcv.YNA.20261227.PAF20261227059901009_P1.jpg",
+   "outlets": 1,
+   "sources": [
+    {
+     "source": "경향신문",
+     "title": "‘사형 선고’ 하시나 28일 귀국 시도 소식에···방글라데시 ‘긴장 고조’",
+     "link": "https://www.khan.co.kr/article/202612271537001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=kh_world"
     },
     {
      "source": "경향신문",
-     "title": "천안 반도체공장 신축 현장서 계단 분리···노동자 2명 추락사",
-     "link": "https://www.khan.co.kr/article/202612271450001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news"
-    }
-   ]
-  },
-  {
-   "category": "경제",
-   "headline": "1·2세대 실손 가입자, 5세대 갈아타기 늘었다",
-   "body": "5세대 실손보험으로 갈아타면 3년간 보험료를 50% 할인해주는 제도가 시행되면서 1·2세대 가입자의 전환이 늘었다. 한겨레는 전환자가 23% 증가했다고 전했다.",
-   "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/13/PYH2026121306160001300_P2.jpg",
-   "outlets": 2,
-   "sources": [
-    {
-     "source": "연합뉴스",
-     "title": "3년간 보험료 반값…1·2세대 실손, 5세대로 갈아타기 늘었다",
-     "link": "https://www.yna.co.kr/view/AKR20261226024500002"
-    },
-    {
-     "source": "한겨레",
-     "title": "‘3년간 보험료 반값’…5세대 실손으로 갈아탄 1·2세대 23% 증가",
-     "link": "https://www.hani.co.kr/arti/economy/finance/1293798.html"
-    }
-   ]
-  },
-  {
-   "category": "사회",
-   "headline": "서해선~경부선 연결 고속철도 추진…서울~홍성 41분",
-   "body": "국토교통부는 28일 수도권과 충남·전북을 고속철도로 잇는 서해선~경부고속선 연결선 철도 건설사업의 기본계획과 관련한 발표를 예정하고 있다. 제목에 따르면 서울~홍성 이동시간이 2시간에서 41분으로 줄며 연결 시점은 2035년이다.",
-   "image": "https://img.yna.co.kr/photo/cms/2026/04/09/27/PCM20260409000027063_P2.jpg",
-   "outlets": 2,
-   "sources": [
-    {
-     "source": "연합뉴스",
-     "title": "서울∼홍성 철도로 2시간→41분…2035년 서해선∼경부선 잇는다",
-     "link": "https://www.yna.co.kr/view/AKR20261225025900003"
-    },
-    {
-     "source": "SBS",
-     "title": "서울∼홍성 철도로 2시간→41분…2035년 서해선∼경부선 잇는다",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911218&plink=RSSLINK&cooper=RSSREADER"
+     "title": "‘사형 선고’ 하시나 전 총리 귀국 시도에 방글라데시 발칵",
+     "link": "https://www.khan.co.kr/article/202612271955025/?utm_source=khan_rss&utm_medium=rss&utm_campaign=kh_world"
     }
    ]
   }
  ],
  "links": [
   "https://news.sbs.co.kr/news/endPage.do?news_id=N1008906683&plink=RSSLINK&cooper=RSSREADER",
-  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910361&plink=RSSLINK&cooper=RSSREADER",
-  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910500&plink=RSSLINK&cooper=RSSREADER",
-  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910537&plink=RSSLINK&cooper=RSSREADER",
-  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910568&plink=RSSLINK&cooper=RSSREADER",
-  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910570&plink=RSSLINK&cooper=RSSREADER",
   "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910579&plink=RSSLINK&cooper=RSSREADER",
   "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910591&plink=RSSLINK&cooper=RSSREADER",
   "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910592&plink=RSSLINK&cooper=RSSREADER",
   "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910593&plink=RSSLINK&cooper=RSSREADER",
   "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910594&plink=RSSLINK&cooper=RSSREADER",
   "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910595&plink=RSSLINK&cooper=RSSREADER",
-  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910602&plink=RSSLINK&cooper=RSSREADER",
-  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910603&plink=RSSLINK&cooper=RSSREADER",
-  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910626&plink=RSSLINK&cooper=RSSREADER",
-  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910673&plink=RSSLINK&cooper=RSSREADER",
   "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910680&plink=RSSLINK&cooper=RSSREADER",
-  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910681&plink=RSSLINK&cooper=RSSREADER",
   "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910688&plink=RSSLINK&cooper=RSSREADER",
   "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910718&plink=RSSLINK&cooper=RSSREADER",
   "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910720&plink=RSSLINK&cooper=RSSREADER",
@@ -356,33 +416,21 @@
   "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910739&plink=RSSLINK&cooper=RSSREADER",
   "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910740&plink=RSSLINK&cooper=RSSREADER",
   "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910761&plink=RSSLINK&cooper=RSSREADER",
-  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910763&plink=RSSLINK&cooper=RSSREADER",
-  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910764&plink=RSSLINK&cooper=RSSREADER",
   "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910765&plink=RSSLINK&cooper=RSSREADER",
   "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910789&plink=RSSLINK&cooper=RSSREADER",
   "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910856&plink=RSSLINK&cooper=RSSREADER",
-  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910864&plink=RSSLINK&cooper=RSSREADER",
   "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910906&plink=RSSLINK&cooper=RSSREADER",
   "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910912&plink=RSSLINK&cooper=RSSREADER",
-  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910915&plink=RSSLINK&cooper=RSSREADER",
-  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910918&plink=RSSLINK&cooper=RSSREADER",
   "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910944&plink=RSSLINK&cooper=RSSREADER",
   "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910949&plink=RSSLINK&cooper=RSSREADER",
   "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910953&plink=RSSLINK&cooper=RSSREADER",
   "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910954&plink=RSSLINK&cooper=RSSREADER",
   "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910956&plink=RSSLINK&cooper=RSSREADER",
   "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910960&plink=RSSLINK&cooper=RSSREADER",
-  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910961&plink=RSSLINK&cooper=RSSREADER",
   "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910962&plink=RSSLINK&cooper=RSSREADER",
-  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910970&plink=RSSLINK&cooper=RSSREADER",
-  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910976&plink=RSSLINK&cooper=RSSREADER",
-  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910984&plink=RSSLINK&cooper=RSSREADER",
   "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910996&plink=RSSLINK&cooper=RSSREADER",
-  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911029&plink=RSSLINK&cooper=RSSREADER",
-  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911035&plink=RSSLINK&cooper=RSSREADER",
   "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911043&plink=RSSLINK&cooper=RSSREADER",
   "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911044&plink=RSSLINK&cooper=RSSREADER",
-  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911045&plink=RSSLINK&cooper=RSSREADER",
   "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911047&plink=RSSLINK&cooper=RSSREADER",
   "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911053&plink=RSSLINK&cooper=RSSREADER",
   "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911101&plink=RSSLINK&cooper=RSSREADER",
@@ -427,7 +475,32 @@
   "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911283&plink=RSSLINK&cooper=RSSREADER",
   "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911290&plink=RSSLINK&cooper=RSSREADER",
   "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911299&plink=RSSLINK&cooper=RSSREADER",
+  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911304&plink=RSSLINK&cooper=RSSREADER",
   "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911305&plink=RSSLINK&cooper=RSSREADER",
+  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911318&plink=RSSLINK&cooper=RSSREADER",
+  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911327&plink=RSSLINK&cooper=RSSREADER",
+  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911333&plink=RSSLINK&cooper=RSSREADER",
+  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911336&plink=RSSLINK&cooper=RSSREADER",
+  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911337&plink=RSSLINK&cooper=RSSREADER",
+  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911338&plink=RSSLINK&cooper=RSSREADER",
+  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911339&plink=RSSLINK&cooper=RSSREADER",
+  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911340&plink=RSSLINK&cooper=RSSREADER",
+  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911342&plink=RSSLINK&cooper=RSSREADER",
+  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911383&plink=RSSLINK&cooper=RSSREADER",
+  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911389&plink=RSSLINK&cooper=RSSREADER",
+  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911390&plink=RSSLINK&cooper=RSSREADER",
+  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911395&plink=RSSLINK&cooper=RSSREADER",
+  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911401&plink=RSSLINK&cooper=RSSREADER",
+  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911402&plink=RSSLINK&cooper=RSSREADER",
+  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911422&plink=RSSLINK&cooper=RSSREADER",
+  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911423&plink=RSSLINK&cooper=RSSREADER",
+  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911424&plink=RSSLINK&cooper=RSSREADER",
+  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911456&plink=RSSLINK&cooper=RSSREADER",
+  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911458&plink=RSSLINK&cooper=RSSREADER",
+  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911461&plink=RSSLINK&cooper=RSSREADER",
+  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911472&plink=RSSLINK&cooper=RSSREADER",
+  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911475&plink=RSSLINK&cooper=RSSREADER",
+  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911489&plink=RSSLINK&cooper=RSSREADER",
   "https://www.hani.co.kr/arti/culture/book/1293766.html",
   "https://www.hani.co.kr/arti/culture/book/1293767.html",
   "https://www.hani.co.kr/arti/culture/book/1293771.html",
@@ -450,13 +523,12 @@
   "https://www.hani.co.kr/arti/economy/finance/1293807.html",
   "https://www.hani.co.kr/arti/economy/finance/1293817.html",
   "https://www.hani.co.kr/arti/economy/finance/1293826.html",
+  "https://www.hani.co.kr/arti/economy/finance/1293829.html",
+  "https://www.hani.co.kr/arti/economy/it/1293831.html",
   "https://www.hani.co.kr/arti/economy/marketing/1293787.html",
   "https://www.hani.co.kr/arti/international/america/1293770.html",
   "https://www.hani.co.kr/arti/international/america/1293808.html",
   "https://www.hani.co.kr/arti/international/america/1293815.html",
-  "https://www.hani.co.kr/arti/international/international_general/1293761.html",
-  "https://www.hani.co.kr/arti/international/international_general/1293762.html",
-  "https://www.hani.co.kr/arti/international/international_general/1293763.html",
   "https://www.hani.co.kr/arti/international/international_general/1293764.html",
   "https://www.hani.co.kr/arti/international/international_general/1293768.html",
   "https://www.hani.co.kr/arti/international/international_general/1293769.html",
@@ -467,10 +539,19 @@
   "https://www.hani.co.kr/arti/international/international_general/1293813.html",
   "https://www.hani.co.kr/arti/international/international_general/1293819.html",
   "https://www.hani.co.kr/arti/international/international_general/1293824.html",
+  "https://www.hani.co.kr/arti/international/international_general/1293835.html",
+  "https://www.hani.co.kr/arti/international/international_general/1293837.html",
+  "https://www.hani.co.kr/arti/international/international_general/1293843.html",
+  "https://www.hani.co.kr/arti/international/japan/1293860.html",
   "https://www.hani.co.kr/arti/science/science_general/1293778.html",
   "https://www.hani.co.kr/arti/science/science_general/1293803.html",
   "https://www.hani.co.kr/arti/society/environment/1293809.html",
   "https://www.hani.co.kr/arti/society/health/1293800.html",
+  "https://www.hani.co.kr/arti/society/internalmove/1293859.html",
+  "https://www.hani.co.kr/arti/society/ngo/1293858.html",
+  "https://www.hani.co.kr/arti/society/ngo/1293863.html",
+  "https://www.hani.co.kr/arti/society/obituary/1293857.html",
+  "https://www.hani.co.kr/arti/society/obituary/1293862.html",
   "https://www.hani.co.kr/arti/society/schooling/1293816.html",
   "https://www.hani.co.kr/arti/society/society_general/1293781.html",
   "https://www.hani.co.kr/arti/society/society_general/1293782.html",
@@ -478,20 +559,16 @@
   "https://www.hani.co.kr/arti/society/society_general/1293793.html",
   "https://www.hani.co.kr/arti/society/society_general/1293810.html",
   "https://www.hani.co.kr/arti/society/society_general/1293814.html",
+  "https://www.hani.co.kr/arti/society/society_general/1293834.html",
+  "https://www.hani.co.kr/arti/society/society_general/1293851.html",
+  "https://www.hani.co.kr/arti/society/society_general/1293867.html",
+  "https://www.hani.co.kr/arti/society/society_general/1293868.html",
   "https://www.hani.co.kr/arti/sports/baseball/1293786.html",
   "https://www.hani.co.kr/arti/sports/baseball/1293818.html",
   "https://www.hani.co.kr/arti/sports/basketball/1293797.html",
+  "https://www.hani.co.kr/arti/sports/basketball/1293841.html",
   "https://www.hani.co.kr/arti/sports/soccer/1293804.html",
-  "https://www.khan.co.kr/article/202612261627001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=kh_world",
-  "https://www.khan.co.kr/article/202612261639001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
-  "https://www.khan.co.kr/article/202612261647001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
-  "https://www.khan.co.kr/article/202612261715001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
-  "https://www.khan.co.kr/article/202612261729001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
-  "https://www.khan.co.kr/article/202612261758001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-  "https://www.khan.co.kr/article/202612261906001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
-  "https://www.khan.co.kr/article/202612261921001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=culture_news",
-  "https://www.khan.co.kr/article/202612261929001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=culture_news",
-  "https://www.khan.co.kr/article/202612262007001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+  "https://www.hani.co.kr/arti/sports/sports_general/1293840.html",
   "https://www.khan.co.kr/article/202612262045001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
   "https://www.khan.co.kr/article/202612262100001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=science_news",
   "https://www.khan.co.kr/article/202612262126001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
@@ -548,7 +625,55 @@
   "https://www.khan.co.kr/article/202612271611001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
   "https://www.khan.co.kr/article/202612271611011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=kh_world",
   "https://www.khan.co.kr/article/202612271614001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-  "https://www.yna.co.kr/view/AKR20261203196270007",
+  "https://www.khan.co.kr/article/202612271634001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+  "https://www.khan.co.kr/article/202612271636001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+  "https://www.khan.co.kr/article/202612271643001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+  "https://www.khan.co.kr/article/202612271644001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+  "https://www.khan.co.kr/article/202612271658001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+  "https://www.khan.co.kr/article/202612271701001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+  "https://www.khan.co.kr/article/202612271723001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=kh_world",
+  "https://www.khan.co.kr/article/202612271735001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=kh_world",
+  "https://www.khan.co.kr/article/202612271749001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+  "https://www.khan.co.kr/article/202612271809001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+  "https://www.khan.co.kr/article/202612271813001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+  "https://www.khan.co.kr/article/202612271918005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+  "https://www.khan.co.kr/article/202612271918015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+  "https://www.khan.co.kr/article/202612271919005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+  "https://www.khan.co.kr/article/202612271922005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=science_news",
+  "https://www.khan.co.kr/article/202612271922015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=science_news",
+  "https://www.khan.co.kr/article/202612271922025/?utm_source=khan_rss&utm_medium=rss&utm_campaign=science_news",
+  "https://www.khan.co.kr/article/202612271942005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+  "https://www.khan.co.kr/article/202612271942015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+  "https://www.khan.co.kr/article/202612271942025/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+  "https://www.khan.co.kr/article/202612271945005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+  "https://www.khan.co.kr/article/202612271945015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+  "https://www.khan.co.kr/article/202612271945025/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+  "https://www.khan.co.kr/article/202612271945035/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+  "https://www.khan.co.kr/article/202612271949005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+  "https://www.khan.co.kr/article/202612271949015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+  "https://www.khan.co.kr/article/202612271949025/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+  "https://www.khan.co.kr/article/202612271949035/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+  "https://www.khan.co.kr/article/202612271949045/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+  "https://www.khan.co.kr/article/202612271952005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=culture_news",
+  "https://www.khan.co.kr/article/202612271952015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=culture_news",
+  "https://www.khan.co.kr/article/202612271955005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=kh_world",
+  "https://www.khan.co.kr/article/202612271955015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=kh_world",
+  "https://www.khan.co.kr/article/202612271955025/?utm_source=khan_rss&utm_medium=rss&utm_campaign=kh_world",
+  "https://www.khan.co.kr/article/202612271956005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=kh_world",
+  "https://www.khan.co.kr/article/202612271958005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+  "https://www.khan.co.kr/article/202612271958015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+  "https://www.khan.co.kr/article/202612271959001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+  "https://www.khan.co.kr/article/202612272001005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+  "https://www.khan.co.kr/article/202612272001015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+  "https://www.khan.co.kr/article/202612272001025/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+  "https://www.khan.co.kr/article/202612272002005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=science_news",
+  "https://www.khan.co.kr/article/202612272002015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+  "https://www.khan.co.kr/article/202612272005005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+  "https://www.khan.co.kr/article/202612272005015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+  "https://www.khan.co.kr/article/202612272005025/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+  "https://www.khan.co.kr/article/202612272009005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+  "https://www.khan.co.kr/article/202612272013005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=kh_world",
+  "https://www.yna.co.kr/view/AKR20261203196271007",
   "https://www.yna.co.kr/view/AKR20261214069700017",
   "https://www.yna.co.kr/view/AKR20261216025100065",
   "https://www.yna.co.kr/view/AKR20261221110700052",
@@ -567,7 +692,6 @@
   "https://www.yna.co.kr/view/AKR20261224075800057",
   "https://www.yna.co.kr/view/AKR20261224082400051",
   "https://www.yna.co.kr/view/AKR20261224090600051",
-  "https://www.yna.co.kr/view/AKR20261224098200061",
   "https://www.yna.co.kr/view/AKR20261224099600057",
   "https://www.yna.co.kr/view/AKR20261224109100062",
   "https://www.yna.co.kr/view/AKR20261224110900063",
@@ -583,7 +707,6 @@
   "https://www.yna.co.kr/view/AKR20261224133700017",
   "https://www.yna.co.kr/view/AKR20261224134700030",
   "https://www.yna.co.kr/view/AKR20261224138800017",
-  "https://www.yna.co.kr/view/AKR20261224143300052",
   "https://www.yna.co.kr/view/AKR20261224144000017",
   "https://www.yna.co.kr/view/AKR20261224144700030",
   "https://www.yna.co.kr/view/AKR20261224145800052",
@@ -595,11 +718,9 @@
   "https://www.yna.co.kr/view/AKR20261224156700530",
   "https://www.yna.co.kr/view/AKR20261224157500062",
   "https://www.yna.co.kr/view/AKR20261224159000030",
-  "https://www.yna.co.kr/view/AKR20261224159400064",
   "https://www.yna.co.kr/view/AKR20261224160700017",
   "https://www.yna.co.kr/view/AKR20261224165100017",
   "https://www.yna.co.kr/view/AKR20261224171700530",
-  "https://www.yna.co.kr/view/AKR20261224172752007",
   "https://www.yna.co.kr/view/AKR20261224173700530",
   "https://www.yna.co.kr/view/AKR20261224174400002",
   "https://www.yna.co.kr/view/AKR20261224175700003",
@@ -633,7 +754,6 @@
   "https://www.yna.co.kr/view/AKR20261226024400030",
   "https://www.yna.co.kr/view/AKR20261226024500002",
   "https://www.yna.co.kr/view/AKR20261226027700002",
-  "https://www.yna.co.kr/view/AKR20261226029700004",
   "https://www.yna.co.kr/view/AKR20261226031300008",
   "https://www.yna.co.kr/view/AKR20261226033300004",
   "https://www.yna.co.kr/view/AKR20261226033400004",
@@ -643,48 +763,22 @@
   "https://www.yna.co.kr/view/AKR20261226035000002",
   "https://www.yna.co.kr/view/AKR20261226038900002",
   "https://www.yna.co.kr/view/AKR20261226039000030",
-  "https://www.yna.co.kr/view/AKR20261226039700073",
   "https://www.yna.co.kr/view/AKR20261226039900030",
-  "https://www.yna.co.kr/view/AKR20261226040200005",
-  "https://www.yna.co.kr/view/AKR20261226040351007",
-  "https://www.yna.co.kr/view/AKR20261226040451007",
   "https://www.yna.co.kr/view/AKR20261226040500004",
-  "https://www.yna.co.kr/view/AKR20261226040800073",
-  "https://www.yna.co.kr/view/AKR20261226040900007",
-  "https://www.yna.co.kr/view/AKR20261226040951007",
-  "https://www.yna.co.kr/view/AKR20261226041000530",
   "https://www.yna.co.kr/view/AKR20261226041200002",
   "https://www.yna.co.kr/view/AKR20261226041500004",
-  "https://www.yna.co.kr/view/AKR20261226041800051",
-  "https://www.yna.co.kr/view/AKR20261226041900062",
-  "https://www.yna.co.kr/view/AKR20261226042500007",
   "https://www.yna.co.kr/view/AKR20261226042551007",
   "https://www.yna.co.kr/view/AKR20261226042700003",
   "https://www.yna.co.kr/view/AKR20261226042751003",
-  "https://www.yna.co.kr/view/AKR20261226043900007",
-  "https://www.yna.co.kr/view/AKR20261226044200002",
+  "https://www.yna.co.kr/view/AKR20261226043951007",
   "https://www.yna.co.kr/view/AKR20261226044300002",
-  "https://www.yna.co.kr/view/AKR20261226044600109",
   "https://www.yna.co.kr/view/AKR20261226044700002",
-  "https://www.yna.co.kr/view/AKR20261226044900007",
-  "https://www.yna.co.kr/view/AKR20261226045000007",
   "https://www.yna.co.kr/view/AKR20261226045300002",
   "https://www.yna.co.kr/view/AKR20261226045500002",
-  "https://www.yna.co.kr/view/AKR20261226045600017",
-  "https://www.yna.co.kr/view/AKR20261226046100098",
-  "https://www.yna.co.kr/view/AKR20261226046200007",
   "https://www.yna.co.kr/view/AKR20261226046400002",
-  "https://www.yna.co.kr/view/AKR20261226046500109",
   "https://www.yna.co.kr/view/AKR20261226047200003",
-  "https://www.yna.co.kr/view/AKR20261226047300109",
   "https://www.yna.co.kr/view/AKR20261226047400002",
-  "https://www.yna.co.kr/view/AKR20261226047500009",
-  "https://www.yna.co.kr/view/AKR20261226047600062",
-  "https://www.yna.co.kr/view/AKR20261226048000054",
-  "https://www.yna.co.kr/view/AKR20261226048100098",
-  "https://www.yna.co.kr/view/AKR20261226048200084",
   "https://www.yna.co.kr/view/AKR20261226048400003",
-  "https://www.yna.co.kr/view/AKR20261226048600017",
   "https://www.yna.co.kr/view/AKR20261226048700002",
   "https://www.yna.co.kr/view/AKR20261226049900002",
   "https://www.yna.co.kr/view/AKR20261226050100002",
@@ -709,18 +803,17 @@
   "https://www.yna.co.kr/view/AKR20261227003200071",
   "https://www.yna.co.kr/view/AKR20261227004900051",
   "https://www.yna.co.kr/view/AKR20261227005200009",
-  "https://www.yna.co.kr/view/AKR20261227005351504",
+  "https://www.yna.co.kr/view/AKR20261227005251009",
   "https://www.yna.co.kr/view/AKR20261227006000004",
   "https://www.yna.co.kr/view/AKR20261227006100009",
   "https://www.yna.co.kr/view/AKR20261227006300007",
   "https://www.yna.co.kr/view/AKR20261227006800072",
   "https://www.yna.co.kr/view/AKR20261227007500007",
-  "https://www.yna.co.kr/view/AKR20261227007751054",
+  "https://www.yna.co.kr/view/AKR20261227007752054",
   "https://www.yna.co.kr/view/AKR20261227008300009",
   "https://www.yna.co.kr/view/AKR20261227008800004",
   "https://www.yna.co.kr/view/AKR20261227009300003",
   "https://www.yna.co.kr/view/AKR20261227010600065",
-  "https://www.yna.co.kr/view/AKR20261227011600004",
   "https://www.yna.co.kr/view/AKR20261227011651004",
   "https://www.yna.co.kr/view/AKR20261227011900007",
   "https://www.yna.co.kr/view/AKR20261227012000030",
@@ -735,63 +828,38 @@
   "https://www.yna.co.kr/view/AKR20261227013900009",
   "https://www.yna.co.kr/view/AKR20261227014200007",
   "https://www.yna.co.kr/view/AKR20261227014300056",
-  "https://www.yna.co.kr/view/AKR20261227014400527",
-  "https://www.yna.co.kr/view/AKR20261227014500527",
-  "https://www.yna.co.kr/view/AKR20261227014600527",
   "https://www.yna.co.kr/view/AKR20261227014700075",
   "https://www.yna.co.kr/view/AKR20261227014900007",
   "https://www.yna.co.kr/view/AKR20261227015100051",
   "https://www.yna.co.kr/view/AKR20261227015200051",
   "https://www.yna.co.kr/view/AKR20261227015300003",
   "https://www.yna.co.kr/view/AKR20261227015400051",
-  "https://www.yna.co.kr/view/AKR20261227015800061",
   "https://www.yna.co.kr/view/AKR20261227016000004",
   "https://www.yna.co.kr/view/AKR20261227016100004",
-  "https://www.yna.co.kr/view/AKR20261227016200061",
   "https://www.yna.co.kr/view/AKR20261227016300030",
   "https://www.yna.co.kr/view/AKR20261227016500003",
-  "https://www.yna.co.kr/view/AKR20261227016700054",
   "https://www.yna.co.kr/view/AKR20261227016800073",
   "https://www.yna.co.kr/view/AKR20261227017000030",
   "https://www.yna.co.kr/view/AKR20261227017200003",
-  "https://www.yna.co.kr/view/AKR20261227017300055",
   "https://www.yna.co.kr/view/AKR20261227017500003",
   "https://www.yna.co.kr/view/AKR20261227017700003",
-  "https://www.yna.co.kr/view/AKR20261227018000004",
   "https://www.yna.co.kr/view/AKR20261227018100003",
-  "https://www.yna.co.kr/view/AKR20261227018400053",
   "https://www.yna.co.kr/view/AKR20261227018800030",
-  "https://www.yna.co.kr/view/AKR20261227018900053",
-  "https://www.yna.co.kr/view/AKR20261227019400056",
-  "https://www.yna.co.kr/view/AKR20261227019500527",
-  "https://www.yna.co.kr/view/AKR20261227019600527",
-  "https://www.yna.co.kr/view/AKR20261227019700527",
-  "https://www.yna.co.kr/view/AKR20261227019800527",
-  "https://www.yna.co.kr/view/AKR20261227019900527",
-  "https://www.yna.co.kr/view/AKR20261227020000527",
-  "https://www.yna.co.kr/view/AKR20261227020100527",
-  "https://www.yna.co.kr/view/AKR20261227020200527",
-  "https://www.yna.co.kr/view/AKR20261227020300527",
-  "https://www.yna.co.kr/view/AKR20261227020400527",
-  "https://www.yna.co.kr/view/AKR20261227020500527",
+  "https://www.yna.co.kr/view/AKR20261227019451056",
   "https://www.yna.co.kr/view/AKR20261227020600054",
   "https://www.yna.co.kr/view/AKR20261227020700003",
   "https://www.yna.co.kr/view/AKR20261227020800011",
   "https://www.yna.co.kr/view/AKR20261227020900053",
   "https://www.yna.co.kr/view/AKR20261227021000030",
-  "https://www.yna.co.kr/view/AKR20261227021100053",
   "https://www.yna.co.kr/view/AKR20261227021200055",
   "https://www.yna.co.kr/view/AKR20261227021300065",
   "https://www.yna.co.kr/view/AKR20261227021800053",
   "https://www.yna.co.kr/view/AKR20261227022000007",
-  "https://www.yna.co.kr/view/AKR20261227022200053",
-  "https://www.yna.co.kr/view/AKR20261227022400053",
   "https://www.yna.co.kr/view/AKR20261227023000054",
   "https://www.yna.co.kr/view/AKR20261227023100089",
   "https://www.yna.co.kr/view/AKR20261227023300064",
   "https://www.yna.co.kr/view/AKR20261227023400009",
   "https://www.yna.co.kr/view/AKR20261227023500530",
-  "https://www.yna.co.kr/view/AKR20261227023700062",
   "https://www.yna.co.kr/view/AKR20261227023900009",
   "https://www.yna.co.kr/view/AKR20261227023951009",
   "https://www.yna.co.kr/view/AKR20261227024000062",
@@ -815,6 +883,7 @@
   "https://www.yna.co.kr/view/AKR20261227029200017",
   "https://www.yna.co.kr/view/AKR20261227029700004",
   "https://www.yna.co.kr/view/AKR20261227029751004",
+  "https://www.yna.co.kr/view/AKR20261227029752004",
   "https://www.yna.co.kr/view/AKR20261227029800054",
   "https://www.yna.co.kr/view/AKR20261227030000527",
   "https://www.yna.co.kr/view/AKR20261227030100527",
@@ -856,6 +925,7 @@
   "https://www.yna.co.kr/view/AKR20261227042100055",
   "https://www.yna.co.kr/view/AKR20261227042300527",
   "https://www.yna.co.kr/view/AKR20261227042400007",
+  "https://www.yna.co.kr/view/AKR20261227042451007",
   "https://www.yna.co.kr/view/AKR20261227042600527",
   "https://www.yna.co.kr/view/AKR20261227042700007",
   "https://www.yna.co.kr/view/AKR20261227043000003",
@@ -865,6 +935,80 @@
   "https://www.yna.co.kr/view/AKR20261227043700055",
   "https://www.yna.co.kr/view/AKR20261227043800527",
   "https://www.yna.co.kr/view/AKR20261227043900527",
-  "https://www.yna.co.kr/view/AKR20261227044200007"
+  "https://www.yna.co.kr/view/AKR20261227044200007",
+  "https://www.yna.co.kr/view/AKR20261227044500083",
+  "https://www.yna.co.kr/view/AKR20261227044600007",
+  "https://www.yna.co.kr/view/AKR20261227044652007",
+  "https://www.yna.co.kr/view/AKR20261227044700007",
+  "https://www.yna.co.kr/view/AKR20261227044751007",
+  "https://www.yna.co.kr/view/AKR20261227044800527",
+  "https://www.yna.co.kr/view/AKR20261227044900527",
+  "https://www.yna.co.kr/view/AKR20261227045200064",
+  "https://www.yna.co.kr/view/AKR20261227045600089",
+  "https://www.yna.co.kr/view/AKR20261227045700009",
+  "https://www.yna.co.kr/view/AKR20261227046000704",
+  "https://www.yna.co.kr/view/AKR20261227046500017",
+  "https://www.yna.co.kr/view/AKR20261227046600004",
+  "https://www.yna.co.kr/view/AKR20261227046700004",
+  "https://www.yna.co.kr/view/AKR20261227046800007",
+  "https://www.yna.co.kr/view/AKR20261227046851007",
+  "https://www.yna.co.kr/view/AKR20261227047000530",
+  "https://www.yna.co.kr/view/AKR20261227047200084",
+  "https://www.yna.co.kr/view/AKR20261227047300054",
+  "https://www.yna.co.kr/view/AKR20261227047400065",
+  "https://www.yna.co.kr/view/AKR20261227048000527",
+  "https://www.yna.co.kr/view/AKR20261227048100527",
+  "https://www.yna.co.kr/view/AKR20261227048200527",
+  "https://www.yna.co.kr/view/AKR20261227048300527",
+  "https://www.yna.co.kr/view/AKR20261227048400007",
+  "https://www.yna.co.kr/view/AKR20261227048500704",
+  "https://www.yna.co.kr/view/AKR20261227048800007",
+  "https://www.yna.co.kr/view/AKR20261227048851007",
+  "https://www.yna.co.kr/view/AKR20261227049000530",
+  "https://www.yna.co.kr/view/AKR20261227049100527",
+  "https://www.yna.co.kr/view/AKR20261227049200527",
+  "https://www.yna.co.kr/view/AKR20261227049600004",
+  "https://www.yna.co.kr/view/AKR20261227049800007",
+  "https://www.yna.co.kr/view/AKR20261227050100054",
+  "https://www.yna.co.kr/view/AKR20261227050900054",
+  "https://www.yna.co.kr/view/AKR20261227051300005",
+  "https://www.yna.co.kr/view/AKR20261227051400009",
+  "https://www.yna.co.kr/view/AKR20261227051500527",
+  "https://www.yna.co.kr/view/AKR20261227051800371",
+  "https://www.yna.co.kr/view/AKR20261227052000007",
+  "https://www.yna.co.kr/view/AKR20261227052100527",
+  "https://www.yna.co.kr/view/AKR20261227052400056",
+  "https://www.yna.co.kr/view/AKR20261227052500007",
+  "https://www.yna.co.kr/view/AKR20261227052600062",
+  "https://www.yna.co.kr/view/AKR20261227052700007",
+  "https://www.yna.co.kr/view/AKR20261227052900061",
+  "https://www.yna.co.kr/view/AKR20261227053000009",
+  "https://www.yna.co.kr/view/AKR20261227053200005",
+  "https://www.yna.co.kr/view/AKR20261227053700051",
+  "https://www.yna.co.kr/view/AKR20261227053900505",
+  "https://www.yna.co.kr/view/AKR20261227054200083",
+  "https://www.yna.co.kr/view/AKR20261227054300527",
+  "https://www.yna.co.kr/view/AKR20261227054400527",
+  "https://www.yna.co.kr/view/AKR20261227054600007",
+  "https://www.yna.co.kr/view/AKR20261227055300007",
+  "https://www.yna.co.kr/view/AKR20261227055400099",
+  "https://www.yna.co.kr/view/AKR20261227055500530",
+  "https://www.yna.co.kr/view/AKR20261227055700017",
+  "https://www.yna.co.kr/view/AKR20261227055900083",
+  "https://www.yna.co.kr/view/AKR20261227056000065",
+  "https://www.yna.co.kr/view/AKR20261227056500530",
+  "https://www.yna.co.kr/view/AKR20261227056700527",
+  "https://www.yna.co.kr/view/AKR20261227058300527",
+  "https://www.yna.co.kr/view/AKR20261227058500004",
+  "https://www.yna.co.kr/view/AKR20261227058600527",
+  "https://www.yna.co.kr/view/AKR20261227058700527",
+  "https://www.yna.co.kr/view/AKR20261227058800527",
+  "https://www.yna.co.kr/view/AKR20261227058900527",
+  "https://www.yna.co.kr/view/AKR20261227059000063",
+  "https://www.yna.co.kr/view/AKR20261227059600073",
+  "https://www.yna.co.kr/view/AKR20261227059800084",
+  "https://www.yna.co.kr/view/AKR20261227060000108",
+  "https://www.yna.co.kr/view/AKR20261227060100085",
+  "https://www.yna.co.kr/view/AKR20261227060200527"
  ]
 }
